@@ -4,7 +4,13 @@
 | Lastname        | Name             | Code       |
 |-----------------|------------------|------------|
 | Jimenez Ramirez | Samuel Alejandro | 202126652  |
+| Muñoz Almeida | Carlos Manuel | 202120331 |
 ### Technologies
 - Kotlin
 
 # MS 2
+
+### Selected problems
+
+1. Recycling Points in Bogota
+2. Turn Machine
