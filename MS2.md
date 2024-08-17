@@ -8,7 +8,7 @@
 # Interviews
 
 
-## Carlos Muñoz: Turn Machine. 
+## Carlos Muñoz: Turn Machine
 
 ### Interview structure
 
