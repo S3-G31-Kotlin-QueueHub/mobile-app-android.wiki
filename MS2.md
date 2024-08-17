@@ -37,7 +37,7 @@ For get more information about the UI that the users expect, we will ask why tha
 If it is possible, we will ask to the user for current alternatives to our expected app. With this question we will evaluate the competition and also know about others solutions in order to try to be the best. 
 ### Interview
 [Link to oneDrive](https://uniandes-my.sharepoint.com/:u:/g/personal/sa_jimenezr1_uniandes_edu_co/Eacnq14kOZJApzqpk_01SHoBD0mkjxyuFmVceg0ddHWKgQ?e=Qbvkw2)
-### Interview summary
+### Interview situations
 *Hypothesis:* People wants ways to buy cheap food, restaurants wants to approach the food that will be wasting
 | Situation | What? | How? | Why? | Who? | 
 | ----------- | ----------- |----------- | ----------- | ----------- | 
