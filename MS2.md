@@ -7,6 +7,50 @@
 
 # Interviews
 
+## Nicolas Perez Teran: Campus Interactive Map
+
+### Interview Structure
+
+
+1. First, I asked the interviewee if they had time for the interview and explained that the focus was on addressing the challenges some students might face in navigating the campus.
+
+Questions
+1. Are you a university student?
+This question aims to determine if the interviewee is part of the educational community or if they are a guest.
+
+2. Do you currently have any difficulty moving around the campus?
+This question focuses on checking if the person might need specific routes based on their difficulties.
+
+3. When the semester begins, do you find it easy to locate the buildings where you have classes?
+This question is aimed at assessing if the person experiences any issues at the start of the semester, considering that finding unknown places can be challenging.
+
+4. Do you consider yourself very familiar with all the university buildings?
+This question is used to verify if the person can navigate the campus independently. If they can, it suggests they may no longer need the app.
+
+5. In your first semesters, how difficult was it for you to navigate the campus on a scale from 1 to 10?
+This question helps determine if the interviewee experienced difficulties early on (asked if the person answered "Yes" to the previous question).
+
+6. When did you feel capable of navigating the campus?
+This question is used if the person answered "Yes" to question 4, to understand how long it took for them to stop relying on apps or other methods for navigation.
+
+7. Have you attended conferences at the university? If so, did you need help finding the meeting point?
+This question helps check if the meeting points on campus are clear for attendees.
+
+8. How difficult is it for you to understand the location of classrooms and buildings?
+Considering that classrooms are labeled as BUILDING-NUMBER, this question assesses a student's ability to identify these rooms and their locations.
+
+9. What other alternatives do you use when you get disoriented on campus?
+This question aims to discover what methods students currently use to orient themselves.
+
+10. Do you have difficulties moving from one class to another?
+This question is intended to understand if a student has trouble navigating from one classroom to another, given the typical 10-minute window between classes.
+
+11. Would you use an interactive map to find your way around the campus? Do you think it would be useful for external visitors to the university?
+This question aims to gauge interest in the proposed solution: an interactive map.
+
+### Interview
+[Link to oneDrive](https://uniandes-my.sharepoint.com/:u:/g/personal/n_perezt2_uniandes_edu_co/EfEG7YeP_fJGvQev5Aex8SYBAEsOohcMOqfecWc98Uzclg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=YSgfyA)
+
 ## Samuel Jimenez : Wasted food in Bogotá 
 ### Interview structure
 1. Presentation and agree recording. 
@@ -56,7 +100,12 @@ If it is possible, we will ask to the user for current alternatives to our expec
 
 # Brainstorm process
 ![image](https://github.com/user-attachments/assets/53dac4a3-a001-44d6-9039-a3b74604c183)
-![image](https://github.com/user-attachments/assets/1a8caff3-9cdb-4fcc-a4e9-09823c06bd3c)
+![image](https://github.com/user-attachments/assets/65d358e7-abfd-4581-9726-b288e730f730)
 
 # Prototype
+![image](https://github.com/user-attachments/assets/8d75ff3c-660a-4ccb-a2c1-528a8a2a3d5e)
+
+[Explanation](https://uniandes-my.sharepoint.com/:u:/g/personal/n_perezt2_uniandes_edu_co/EWNnHXXjJBJGuB6eG2V42qQB3ar688qHKbtq8Izi3q0W6A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1HVHoT)
+
+
 
