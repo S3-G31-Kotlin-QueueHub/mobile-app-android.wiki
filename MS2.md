@@ -229,7 +229,7 @@ Our brainstorming process consists of looking at the pros, cons, and additional 
 
 # Video of the solution prototype
 
-[Explanation](https://uniandes-my.sharepoint.com/:u:/g/personal/n_perezt2_uniandes_edu_co/EWNnHXXjJBJGuB6eG2V42qQB3ar688qHKbtq8Izi3q0W6A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1HVHoT)
+[Explanation](https://uniandes-my.sharepoint.com/:v:/g/personal/n_perezt2_uniandes_edu_co/EZZWLLE9TgxJgsR6ALk2lTMBRtjegUMXbS-BgmHmM3EjmA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hcBV1P)
 
 
 
