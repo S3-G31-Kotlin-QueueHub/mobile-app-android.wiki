@@ -204,12 +204,17 @@ If it is possible, we will ask to the user for current alternatives to our expec
 ## Journey Map of turn machine experience
 ![WhatsApp Image 2024-08-16 at 18 10 33_07679161](https://github.com/user-attachments/assets/b0acada9-0e39-44fd-9f62-948acdc92e31)
 
-# Brainstorm process
+# Brainstorming process
+
+Our brainstorming process consists of looking at the pros, cons, and additional ideas that could solve the process in question. Finally, after this process we hold a vote and choose the problem and its respective solution to work on.
+
 ![image](https://github.com/user-attachments/assets/53dac4a3-a001-44d6-9039-a3b74604c183)
 ![image](https://github.com/user-attachments/assets/65d358e7-abfd-4581-9726-b288e730f730)
 
 # Prototype
 ![image](https://github.com/user-attachments/assets/8d75ff3c-660a-4ccb-a2c1-528a8a2a3d5e)
+
+# Video of the solution prototype
 
 [Explanation](https://uniandes-my.sharepoint.com/:u:/g/personal/n_perezt2_uniandes_edu_co/EWNnHXXjJBJGuB6eG2V42qQB3ar688qHKbtq8Izi3q0W6A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1HVHoT)
 
