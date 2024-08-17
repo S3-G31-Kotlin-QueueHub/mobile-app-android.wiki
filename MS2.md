@@ -84,8 +84,23 @@ Brief explanation about the idea of an app mobile to virtualize queues.
 -	Do you have additional comment or suggestion?
 -	Gratitude for the time and participation
 
+### Interview
+
+[Link to OneDrive](https://uniandes-my.sharepoint.com/:v:/g/personal/c_munoza_uniandes_edu_co/EQyrJnXoEOBIrApvqhcTd9MBk7VHfM8lARh9fQya9qVElw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=61eDnT)
+
+### Interview situations
+*Hypothesis:* People are tired of standing in queues, as they often take up a lot of time that could be spent on more productive work. One solution to this problem may be a mobile application that allows queues to be virtualised.
+
+| Situation        | What?          | How?       |Why?|Who?|
+|-----------------|------------------|------------|------------|------------|
+| 1 | The users are waiting in a line to claim medicines | They look very annoying, stressed, bored and worried  |They have been waiting for more than 2 hours, and there is still waiting time left. And there is a chance that despite having waited so long, they will not be able to claim the medicines|A young woman. She looks so bored and annoting|
+| 2 | The cashier is serving the queue | He looks so stressed an tired, because he es the only cashier  |He has been work for a long time; people can be rude for the long waiting; cashier is tired an the only one|A young men. He looks so tired|
+| 3 | Operations Analysis Team is trying to get statistics and insights about queue-managment | They look so confuse because some information is refuse  |The information is confuse; There is no good way to get the information|A young woman, she looks confuse|
+| 4 | The user left the queue | They look very imaptient and tired, because they are waiting  |They know they can get the service or product from somewhere else, and they can make better use of their time|A young woman. She looks so bored and annoying|
 
 ## Nicolas Perez Teran: Campus Interactive Map
+
+
 
 ### Interview Structure
 
