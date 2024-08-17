@@ -54,3 +54,9 @@ If it is possible, we will ask to the user for current alternatives to our expec
 ## Journey Map of turn machine experience
 ![WhatsApp Image 2024-08-16 at 18 10 33_07679161](https://github.com/user-attachments/assets/b0acada9-0e39-44fd-9f62-948acdc92e31)
 
+# Brainstorm process
+![image](https://github.com/user-attachments/assets/53dac4a3-a001-44d6-9039-a3b74604c183)
+![image](https://github.com/user-attachments/assets/1a8caff3-9cdb-4fcc-a4e9-09823c06bd3c)
+
+# Prototype
+
