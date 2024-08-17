@@ -7,6 +7,84 @@
 
 # Interviews
 
+
+## Carlos Muñoz: Turn Machine. 
+
+### Interview structure
+
+##### 1.Introduction
+This part has as objective introduce the purpose of the interview.
+- Presentation and explanation of the purpose of the interview.
+- Request for permission to record. 
+
+##### 2. Questions about experiences 
+-	What do you think about queues?
+    -   Get to know the interviewee.
+-	How often do you queue?
+    -	Get to know the experience of the interviewee.
+-	In which places or situations do you queue?
+    -	Get to know the experience of the interviewee.
+-	How long do you spend on average waiting in line?
+    -	Get to know the experience of the interviewee.
+
+##### 3.	Details about the queue process.
+-	Could you describe step by step your typical experience while waiting in line? From the start until the end. And how you feel about that?
+    - Obtain more information about the process that the interviewee is carrying out; this can be useful for creating the journey map.
+-	What do you do while waiting in line? 
+    - Get more information of the waiting process.
+-	At what time of the process and what aspects make you feel more annoying? Why?
+    - Get more information of the process and the interviewee feelings.
+-	When you're finally in line to be served, do you feel happy or something like that, or are you still very frustrated about the time you wasted?
+    - Obtain more information about the interviewee's process and feelings.
+-	Have you ever left a queue? In what situations?
+    - Learn more information about the process that the interviewee performs
+
+##### 4.	Expectations
+-	What do you think is an acceptable waiting time?
+    - Get more details about the expectations of the user.
+
+##### 5.	Interactions with the environment.
+-	How is your interaction with other people while you waiting in line?
+    - Get information about the user's behavior with the environment
+-	What environmental factors (such as weather, comfort of location, etc.) affect your experience in the queue?
+    - Obtain information about the user's behavior with the environment and what makes him feel better or worse
+    
+##### 6.	Before and after the queue
+-	How do you prepare before going to a place where you know you will have to wait in line?
+    - Get more details about the routine that the interviewee does.
+-	How do you feel after completing your queue time and get the service?
+    - Get more details about the routine that the interviewee does.
+
+
+##### 7.	Impact in the perception of service
+-	How does your experience in queue affect the perception about the service or business?
+    - Get more details about perception that the interviewee could have about the service considering the waiting time.
+
+
+##### 8.	Use of technology and another solutions
+-	Do you use now some applications to avoid queues? (Like delivery apps)
+    - Know if the interviewee uses other technologies that can bring a partial solution to the problem.
+-	In what situations and how often?
+    - Know if the interviewee uses other technologies that can bring a partial solution to the problem.
+-	What do you like and not about these solutions?
+    - Know if the interviewee uses other technologies that can bring a partial solution to the problem.
+-	 What do you think about the trackers that restaurants use?
+##### 9.	Idea presentation
+Brief explanation about the idea of an app mobile to virtualize queues.
+- What do you think about that?
+    - Validation of the solution hypotheses
+-	Do you believe that you could use an app like that?
+    - Validation of the solution hypotheses
+-	What characteristics would do you like to see in this app? 
+    - Validation of the solution hypotheses
+-	How would you like to be able to wait in line before arriving at the store?
+    - Validation of the solution hypotheses
+
+##### 10.	The end
+-	Do you have additional comment or suggestion?
+-	Gratitude for the time and participation
+
+
 ## Nicolas Perez Teran: Campus Interactive Map
 
 ### Interview Structure
