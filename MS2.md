@@ -155,6 +155,15 @@ This question aims to gauge interest in the proposed solution: an interactive ma
 ### Interview
 [Link to oneDrive](https://uniandes-my.sharepoint.com/:u:/g/personal/n_perezt2_uniandes_edu_co/EfEG7YeP_fJGvQev5Aex8SYBAEsOohcMOqfecWc98Uzclg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=YSgfyA)
 
+### Interview Situations
+
+| Situation | What? | How? | Why? | Who? |
+| --------- | ----- | ---- | ---- | ---- |
+| 1         | People are attending a conference | They are feeling anxious because they do not know where to go. | This is their first time and there is no one to ask for directions. | A young student who wants to learn more and is getting anxious because it is getting late. |
+| 2         | A first-semester student just arrived at the University | They are overwhelmed and unsure of where to go for their classes. | This is their first day, and they are not yet familiar with the campus layout. | A new student who is trying to find their classes and is feeling lost. |
+| 3         | An invited guest is visiting the campus for a special event | They have trouble finding the event location and information about it. | The guest is unfamiliar with the campus and may not have received detailed directions. | A visitor who is attending a specific event but is unsure of the campus layout. |
+| 4         | A student is too late because he cannot find his classroom | The student is frustrated and stressed due to being late and not finding the classroom. | The student is unfamiliar with the campus layout and is struggling to navigate. | A student who is late for class and is having difficulty locating their classroom. |
+
 ## Samuel Jimenez : Wasted food in Bogotá 
 ### Interview structure
 1. Presentation and agree recording. 
@@ -206,6 +215,7 @@ If it is possible, we will ask to the user for current alternatives to our expec
 
 # Brainstorming process
 
+After analyzing the problems we selected, we decided we have enough acknowledgment to start the brainstorming process. 
 Our brainstorming process consists of looking at the pros, cons, and additional ideas that could solve the process in question. Finally, after this process we hold a vote and choose the problem and its respective solution to work on.
 
 ![image](https://github.com/user-attachments/assets/53dac4a3-a001-44d6-9039-a3b74604c183)
