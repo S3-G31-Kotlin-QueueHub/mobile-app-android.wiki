@@ -45,3 +45,9 @@ If it is possible, we will ask to the user for current alternatives to our expec
 | 2 | People with no much cash want to buy food | They are tired and hungry, they are stressed for their hungry | They don't eat, and they don't have money for expensive food  | Middle age people, young people and everyone who wants to get cheap food|
 | 3 | Foundations that helps people wants to get cheap food | They are search for cheap food in restaurants in order to brings some to eat to their customers | The foundations don't have enough money for prepare or buy food all days | Foundations owners, people who have social interests in help people|
 | 4 | The customer download the app | Throughtout the app store the customer is downloading the app, he feels amazed because is a novelty app| He feels hungry, and don't have enough money, also wants to contribute a social cause | Young or middle age people. Students or group of friends |
+
+# Interview summary
+
+# Journey Maps
+## Journey Map of wasting food app
+![WasteFoodJourneyMap](https://github.com/user-attachments/assets/79f0d8ae-8c79-4cd0-a66a-bc0782bdf1bf)
