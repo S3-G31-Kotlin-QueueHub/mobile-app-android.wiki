@@ -205,7 +205,7 @@ If it is possible, we will ask to the user for current alternatives to our expec
 
 # Interview summary
 
-[Link to interview summary in OneDrive](https://uniandes-my.sharepoint.com/personal/n_perezt2_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fn%5Fperezt2%5Funiandes%5Fedu%5Fco%2FDocuments%2FMOVILES%2FSUMARIZED%29INTERVIEW%2EMP3&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ef45c1940%2D41db%2D4212%2Dba41%2D142fc76977e4)
+[Link to interview summary in OneDrive](https://uniandes-my.sharepoint.com/:u:/g/personal/n_perezt2_uniandes_edu_co/EWNnHXXjJBJGuB6eG2V42qQBLWZbZrCQEgEbSHglZ2T0EA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ikMc3z)
 
 # Journey Maps
 ## Journey Map of wasting food app
