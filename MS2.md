@@ -157,6 +157,9 @@ This question aims to gauge interest in the proposed solution: an interactive ma
 
 ### Interview Situations
 
+*Hypothesis:* It is complicated to navigate the campus at the university when someone is not very familiar with the campus, like with new students or guests.
+
+
 | Situation | What? | How? | Why? | Who? |
 | --------- | ----- | ---- | ---- | ---- |
 | 1         | People are attending a conference | They are feeling anxious because they do not know where to go. | This is their first time and there is no one to ask for directions. | A young student who wants to learn more and is getting anxious because it is getting late. |
