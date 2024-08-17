@@ -12,12 +12,14 @@
 
 ### Interview structure
 
-##### 1.Introduction
+**1. Introduction**
+
 This part has as objective introduce the purpose of the interview.
 - Presentation and explanation of the purpose of the interview.
 - Request for permission to record. 
 
-##### 2. Questions about experiences 
+**2. Questions about experiences**
+
 -	What do you think about queues?
     -   Get to know the interviewee.
 -	How often do you queue?
@@ -27,7 +29,8 @@ This part has as objective introduce the purpose of the interview.
 -	How long do you spend on average waiting in line?
     -	Get to know the experience of the interviewee.
 
-##### 3.	Details about the queue process.
+**3. Details about the queue process.**
+
 -	Could you describe step by step your typical experience while waiting in line? From the start until the end. And how you feel about that?
     - Obtain more information about the process that the interviewee is carrying out; this can be useful for creating the journey map.
 -	What do you do while waiting in line? 
@@ -39,29 +42,34 @@ This part has as objective introduce the purpose of the interview.
 -	Have you ever left a queue? In what situations?
     - Learn more information about the process that the interviewee performs
 
-##### 4.	Expectations
+**4. Expectations**
+
 -	What do you think is an acceptable waiting time?
     - Get more details about the expectations of the user.
 
-##### 5.	Interactions with the environment.
+**5. Interactions with the environment.**
+
 -	How is your interaction with other people while you waiting in line?
     - Get information about the user's behavior with the environment
 -	What environmental factors (such as weather, comfort of location, etc.) affect your experience in the queue?
     - Obtain information about the user's behavior with the environment and what makes him feel better or worse
     
-##### 6.	Before and after the queue
+**6. Before and after the queue**
+
 -	How do you prepare before going to a place where you know you will have to wait in line?
     - Get more details about the routine that the interviewee does.
 -	How do you feel after completing your queue time and get the service?
     - Get more details about the routine that the interviewee does.
 
 
-##### 7.	Impact in the perception of service
+**7. Impact in the perception of service**
+
 -	How does your experience in queue affect the perception about the service or business?
     - Get more details about perception that the interviewee could have about the service considering the waiting time.
 
 
-##### 8.	Use of technology and another solutions
+**8. Use of technology and another solutions**
+
 -	Do you use now some applications to avoid queues? (Like delivery apps)
     - Know if the interviewee uses other technologies that can bring a partial solution to the problem.
 -	In what situations and how often?
@@ -69,7 +77,9 @@ This part has as objective introduce the purpose of the interview.
 -	What do you like and not about these solutions?
     - Know if the interviewee uses other technologies that can bring a partial solution to the problem.
 -	 What do you think about the trackers that restaurants use?
-##### 9.	Idea presentation
+
+**9. Idea presentation**
+
 Brief explanation about the idea of an app mobile to virtualize queues.
 - What do you think about that?
     - Validation of the solution hypotheses
@@ -80,7 +90,8 @@ Brief explanation about the idea of an app mobile to virtualize queues.
 -	How would you like to be able to wait in line before arriving at the store?
     - Validation of the solution hypotheses
 
-##### 10.	The end
+**10. The end**
+
 -	Do you have additional comment or suggestion?
 -	Gratitude for the time and participation
 
