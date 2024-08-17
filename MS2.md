@@ -1,3 +1,12 @@
+# Selected problems
+
+1. Recycling Points in Bogota
+2. Turn Machine
+3. Food Waste in Bogotá.
+4. Campus interactive map application
+
+
+
 *Hypothesis:* People wants ways to buy cheap food, restaurants wants to approach the food that will be wasting
 | Situation | What? | How? | Why? | Who? | 
 | ----------- | ----------- |----------- | ----------- | ----------- | 
