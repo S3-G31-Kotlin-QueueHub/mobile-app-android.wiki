@@ -4,11 +4,8 @@
 
 # [Interview summary](https://uniandes-my.sharepoint.com/:u:/g/personal/n_perezt2_uniandes_edu_co/EWNnHXXjJBJGuB6eG2V42qQBLWZbZrCQEgEbSHglZ2T0EA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ikMc3z)
 
-# Journey Maps
-## Journey Map of wasting food app
-![WasteFoodJourneyMap](https://github.com/user-attachments/assets/79f0d8ae-8c79-4cd0-a66a-bc0782bdf1bf)
-## Journey Map of turn machine experience
-![WhatsApp Image 2024-08-16 at 18 10 33_07679161](https://github.com/user-attachments/assets/b0acada9-0e39-44fd-9f62-948acdc92e31)
+# [Journey Maps]()
+
 
 # Brainstorming process
 
