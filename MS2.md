@@ -1,9 +1,4 @@
-# Selected problems
-
-1. Recycling Points in Bogota
-2. Turn Machine
-3. Food Waste in Bogotá.
-4. Campus interactive map application
+# [Selected problems]()
 
 # Interviews
 
@@ -230,6 +225,5 @@ Our brainstorming process consists of looking at the pros, cons, and additional 
 # Video of the solution prototype
 
 [Explanation](https://uniandes-my.sharepoint.com/:v:/g/personal/n_perezt2_uniandes_edu_co/EZZWLLE9TgxJgsR6ALk2lTMBRtjegUMXbS-BgmHmM3EjmA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hcBV1P)
-
 
 
