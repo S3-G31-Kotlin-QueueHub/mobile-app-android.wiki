@@ -1,7 +1,11 @@
-### Sección 1
+### Sprint 1
 - [Inicio](Home)
 - [Guía de Inicio](Guia-de-Inicio)
 
-### Sección 2
+### Sprint 2
 - [Documentación](Documentacion)
 - [Preguntas Frecuentes](Preguntas-Frecuentes)
+
+### Sprint 3
+### Sprint 4
+ 
