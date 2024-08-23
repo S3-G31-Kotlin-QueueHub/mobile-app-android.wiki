@@ -1,4 +1,4 @@
-### Sprint 1
+# Sprint 1
 - [Inicio](Home)
 - [Guía de Inicio](Guia-de-Inicio)
 
