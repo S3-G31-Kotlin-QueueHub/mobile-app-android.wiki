@@ -2,10 +2,10 @@
 - [Inicio](Home)
 - [Guía de Inicio](Guia-de-Inicio)
 
-### Sprint 2
+# Sprint 2
 - [Documentación](Documentacion)
 - [Preguntas Frecuentes](Preguntas-Frecuentes)
 
-### Sprint 3
-### Sprint 4
+# Sprint 3
+# Sprint 4
  
