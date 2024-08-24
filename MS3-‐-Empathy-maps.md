@@ -15,3 +15,12 @@ David Cuevas is a young man who studies in Universidad de los Andes. He wants to
 
 ![Untitled mural_2024-08-24_03-39-33](https://github.com/user-attachments/assets/254b2387-f0fa-40b6-9828-f8c85041bd11)
 
+## Carlos Manuel Muñoz Almeida
+
+We are emphatizying with a nutritionist called Paola Ortega.
+
+Paola Ortega is a young woman who graduated as a nutritionist. She, like many other people, has felt discomfort and stress when waiting in lines. Usually, she has to go to the EPS to claim medicines for her relatives. To do this, she follows a routine in which she wakes up very early, prepares the pertinent documentation and goes to the EPS. This is because she knows that this process can take a long time.
+
+![Empathy map Carlos_2024-08-24_03-53-30](https://github.com/user-attachments/assets/a11be684-98da-48e9-ad7f-520a5efc7776)
+
+
