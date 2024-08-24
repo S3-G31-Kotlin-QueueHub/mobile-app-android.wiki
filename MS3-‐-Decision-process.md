@@ -1,4 +1,4 @@
-# Decision process of app idea
+# Decision process of The App Idea.
 
 To start, we want to clarify that the evidence of this brainstorming process is in [this page](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS2-%E2%80%90-Brainstorming-process) of the wiki.
 
