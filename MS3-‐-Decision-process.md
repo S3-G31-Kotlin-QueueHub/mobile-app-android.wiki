@@ -6,7 +6,9 @@ We started by looking for pros for each of the ideas we had individually chosen 
 
 Once we had the pros we started to place the cons to converge on the ideas that were not feasible or did not suit our tastes. 
 
-Finally we took a vote on which idea we should implement. 
+Finally, we took a vote on which idea we should implement. The final idea was the Turn Machine because we think that is a real problem and is into our development skills.
+
+In the brainstorming process we let us to imagine whatever we want in the apps and say it before writing, if the idea was unrealistic, we decided to don't put in the list.
 
 # Decision process of features
 
