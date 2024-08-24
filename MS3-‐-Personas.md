@@ -8,3 +8,5 @@ The first group includes those people who can easily access technology and want 
 
 The second group includes those people who can't easily access technology and want to join the queue. The limitations could be related to technology, as well as those who don't want to download or use the app.
 ![Untitled Diagram-Oldman drawio](https://github.com/user-attachments/assets/ba7d117a-34d7-4d64-ab73-9d7d7cbc3588)
+
+> The personas were developed by the 3 members of the team. 
