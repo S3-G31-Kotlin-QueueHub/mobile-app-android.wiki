@@ -1,4 +1,14 @@
-# Decision process
+# Decision process of app idea
+
+To start, we want to clarify that the evidence of this brainstorming process is in [this page](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS2-%E2%80%90-Brainstorming-process) of the wiki.
+
+We started by looking for pros for each of the ideas we had individually chosen for an application.
+
+Once we had the pros we started to place the cons to converge on the ideas that were not feasible or did not suit our tastes. 
+
+Finally we took a vote on which idea we should implement. 
+
+# Decision process of features
 
 To make the decision process, as mentioned above, we performed a convergence process in which we categorized the ideas, voted for the ones we liked the most, and refined them more and more. Finally, we chose the ideas that had our 3 votes but were also basic functions of the application and would provide an optimal solution for potential users of the application. The main features and ideas that emerged from this process are the following:
 
