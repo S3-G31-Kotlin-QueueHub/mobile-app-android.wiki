@@ -1,9 +1,9 @@
 # Team 31 📱
-# Sprint 1
+## Sprint 1
 - [MS1](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS1)
 - [MS2](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS2)
 - [MS3](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS3)
-# Sprint 2
-# Sprint 3
-# Sprint 4
+## Sprint 2
+## Sprint 3
+## Sprint 4
  
