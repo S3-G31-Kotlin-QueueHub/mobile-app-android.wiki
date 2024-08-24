@@ -2,4 +2,3 @@ MACHINIMA is a mobile application designed to address the common issue of long w
 
 The app offers a range of features to enhance the user experience and improve queue management. It includes a robust login system that maintains user information across devices and dynamically calculates average wait times for different companies. Users receive reminders via SMS, WhatsApp, or push notifications when their turn is approaching. MACHINIMA also recommends locations based on wait times, provides real-time queue information, and features an interactive map for easy navigation. Companies benefit from detailed statistics and insights into queue management, while users can leave reviews, rate service quality, and make reservations at any time, with a limit on the number of reservations per person.
 
-![image](https://github.com/user-attachments/assets/163406c7-b401-4614-bac7-4a09a95ee440)
