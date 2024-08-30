@@ -1,4 +1,5 @@
 - [Problem and solution](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS4-%E2%80%90-Problem-and-solution)
+- [Analytics persona](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS4-%E2%80%90-Analytics-Persona)
 - [Problem Alternative Solutions](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS4-%E2%80%90-Problem-Alternative-Solutions)
 - [Context Canvas](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS4-%E2%80%90-Context-Canvas)
 - [Business Questions](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS4-%E2%80%90-Business-Questions)
