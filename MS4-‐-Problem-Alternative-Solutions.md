@@ -1,7 +1,8 @@
 # PAS 1
 - **Problem:** 
-<br>The problen is
+<br>The problem is
 - **Alternative:**
-The alternative is
+<br>The alternative is
 - **Solution:**
-The solution is
+<br>The solution is
+
