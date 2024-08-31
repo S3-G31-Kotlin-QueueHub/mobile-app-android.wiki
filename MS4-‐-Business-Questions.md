@@ -4,6 +4,11 @@
 
 **Justification:** This is a type 1 question because it focuses on the telemetry of the application. The question wants to identify which specific feature of the application has the highest average load time. This is directly related to the performance and efficiency of the application.
 
+### BQ 1.2
+**Question:** What is the feature with most reported crashes and bugs in the last month?
+
+**Justification:* This is a type 1 question because this question wants to identify what feature is having more performance issues such as sudden crashes or bugs. As this is totally focused on the telemetry of the application, it is a type 1.
+
 # Type 2
 ### BQ 2.1
 **Question:** Where are the places most frequently visited in weekends and holidays which have a average waiting time greater than 30 minutes?
@@ -34,21 +39,21 @@
 ### BQ 3.2
 **Question:** Would companies appreciate a feature that allows them to see how people feel about their service?
 
-**Justification:**
+**Justification:** The main purpose of this question is to evaluate if it is a good idea to implement a new feature in to the app. As this is related to add a new functuality is is type 3.
 
 ### BQ 3.3
 **Question:** How much time does the user spend in the recommended places view feature? 
 
-**Justification:**
+**Justification:** This question is way to evaluate the time that people take to use this feature to decide what to do with it. Since it is related to define if a functuaility should be removed or not, it is a type 3. 
 
 # Type 4 
 ### BQ 4.1
 **Question:** What are the main frames hours in which the biggest amount of people arrives to the commercial point the weekends of the last year?
 
-**Justification:**
+**Justification:** This question is related to evaluate and analize people's shopping patterns on weekends which is really useful for stores/restaurants/etc because they can get profits by taking new decisions to define when they have to prepare for critical hours or not. As this is a way to use the collected data, it is type 4.
 
 # Type 5
 ### BQ 5.1
-**Question:** How long and at which establishments did the user spend time in line last week?
+**Question:** How long did the user spend time in each stablisment line last week?
 
-**Justification:**
+**Justification:**  This question is focused on defining what characteristics represent the average costumer to each restaurant/store/etc. At the same time, it is important for user to know how they are spending their time and where. As it is related to data that could be useful for external entities and it is related to give a good user experience by data logs to users about their activity, this question is type 3 and type 4.
