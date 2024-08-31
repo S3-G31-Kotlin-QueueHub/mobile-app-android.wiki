@@ -1,6 +1,6 @@
 # Description of the problem
 
-The problem that we found is in queues in restaurants, and commerce shops. Queues could be boring, longer, and frustrating for some users, also the wasting on time in queues could be used in a better way. In this moment doesn't exists a technological tool that could help in this problem, and the only alternative is to place in the queue standing waiting the necessary time to get into the queue. 
+The problem that we found is in queues in restaurants, commerce shops, pharmacies, etc. Queues could be boring, longer, and frustrating for some users, also the wasting on time in queues could be used in a better way. In this moment doesn't exists a technological tool that could help in this problem, and the only alternative is to place in the queue standing waiting the necessary time to get into the queue. 
 
 Also, one related problem is that before to arrive to the restaurant/shop, we don't know if this has a long queue, and we can't plan our time for this. 
 
