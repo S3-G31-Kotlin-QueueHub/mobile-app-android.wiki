@@ -7,7 +7,7 @@
 ### BQ 1.2
 **Question:** What is the feature with most reported crashes and bugs in the last month?
 
-**Justification:* This is a type 1 question because this question wants to identify what feature is having more performance issues such as sudden crashes or bugs. As this is totally focused on the telemetry of the application, it is a type 1.
+**Justification:** This is a type 1 question because this question wants to identify what feature is having more performance issues such as sudden crashes or bugs. As this is totally focused on the telemetry of the application, it is a type 1.
 
 # Type 2
 ### BQ 2.1
