@@ -4,6 +4,6 @@
 - [Personas](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/S1-%E2%80%90-Personas)
 - [Empathy Maps](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/S1-%E2%80%90-Empathy-maps)
 - [Business Questions](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/S1-%E2%80%90-Business-Questions)
-- [VD Map]()
+- [VD Map](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/S1-%E2%80%90-VD-Map)
 - [Functional scenarios]()
 - [Quality scenarios]()
