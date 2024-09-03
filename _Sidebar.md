@@ -7,7 +7,7 @@
 - [MS3](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS3)
 - [MS4](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS4)
 ## Sprint 2
-- [MS5]()
+- [MS5](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS5)
 ## Sprint 3
 ## Sprint 4
 
