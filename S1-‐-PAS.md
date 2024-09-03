@@ -1,0 +1,1 @@
+Describe  your  problem  with YXPAS  structure.  (This  is evaluated in the Wiki)YX:a.At least 12 PAS for the group of 6b.At least 10 PAS for the group of 5c.At least 8 PAS for the group of 4d.At least 6 PAS for the group of 3
