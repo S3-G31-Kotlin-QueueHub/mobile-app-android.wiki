@@ -1,0 +1,1 @@
+Provide  a Context  Canvasfor  your  solution.  The  context canvas must include all the content specified on MS3-O1 template.
