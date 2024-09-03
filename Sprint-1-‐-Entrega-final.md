@@ -6,4 +6,4 @@
 - [Business Questions](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/S1-%E2%80%90-Business-Questions)
 - [VD Map](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/S1-%E2%80%90-VD-Map)
 - [Functional scenarios](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/S1-%E2%80%90-Functional-scenarios)
-- [Quality scenarios]()
+- [Quality scenarios](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/S1-%E2%80%90-Quality-scenarios)
