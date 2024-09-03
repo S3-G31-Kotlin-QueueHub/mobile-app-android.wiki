@@ -1,0 +1,1 @@
+Provide a total of 14business questions using the following restrictions (This is evaluated in the Wiki):a.At least 2type 1questions b.At least 4type 2questions c.At least 4type 3questionsd.At least 2type 4questionse.At least 2type 5questions
