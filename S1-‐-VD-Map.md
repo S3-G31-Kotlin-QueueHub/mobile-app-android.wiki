@@ -1,0 +1,1 @@
+ProvideaVD  Mapfor  your  solution.  The  VD  Map  must display all 14business questions, and the data sources used on it must be obtainable through the designed solution or are publicly available. This task will  also  be  graded  considering  the  quality  of  the  provided  business questions (This is evaluated in the Wiki)
