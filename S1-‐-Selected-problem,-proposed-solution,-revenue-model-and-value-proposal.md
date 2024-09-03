@@ -1,0 +1,1 @@
+[Max  5  points]Describe  the selected  problem, the  proposed  solution, its revenue modeland the value proposalof the proposed solution
