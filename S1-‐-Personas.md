@@ -1,0 +1,1 @@
+Describe XZpersonasfor your problem. (This is evaluated in the Wiki) Each persona description should include at least:You must use the template provided by the course.XZ:a.At least 3 prospectivepersonas and an Analyticspersonas in totalfor the group of 6. b.At least 2 prospectivepersonas and an Analyticspersonas in total for the group of 5, 4and 3.
