@@ -1,7 +1,7 @@
 - [Selected problem, proposed solution, revenue model and value proposal](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/S1-%E2%80%90-Selected-problem,-proposed-solution,-revenue-model-and-value-proposal)
 - [PAS](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/S1-%E2%80%90-PAS)
 - [Context Canvas](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/S1-%E2%80%90-Context-canvas)
-- [Personas]()
+- [Personas](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/S1-%E2%80%90-Personas)
 - [Empathy Maps]()
 - [Business Questions]()
 - [VD Map]()
