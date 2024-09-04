@@ -1,1 +1,3 @@
 ProvideaVD  Mapfor  your  solution.  The  VD  Map  must display all 14business questions, and the data sources used on it must be obtainable through the designed solution or are publicly available. This task will  also  be  graded  considering  the  quality  of  the  provided  business questions (This is evaluated in the Wiki)
+
+![Canvas-VD MAP drawio (1)](https://github.com/user-attachments/assets/61b4c299-90f2-46bd-b413-3895ac2a25d6)
