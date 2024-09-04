@@ -1,4 +1,3 @@
-# Empathy Maps
 ## Nicolas Perez Teran
 
 We are emphatizying with a medicine student called Maria Eslava.
