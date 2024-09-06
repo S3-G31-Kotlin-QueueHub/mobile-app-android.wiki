@@ -48,14 +48,29 @@ Provide a total of 14business questions using the following restrictions (This i
 
 **Justification:** This question is way to evaluate the time that people take to use this feature to decide what to do with it. Since it is related to define if a functuaility should be removed or not, it is a type 3. 
 
+### BQ 3.4
+**Question:** 
+
+**Justification:** 
+
 # Type 4 
 ### BQ 4.1
 **Question:** What are the main frames hours in which the biggest amount of people arrives to the commercial point the weekends of the last year?
 
 **Justification:** This question is related to evaluate and analize people's shopping patterns on weekends which is really useful for stores/restaurants/etc because they can get profits by taking new decisions to define when they have to prepare for critical hours or not. As this is a way to use the collected data, it is type 4.
 
+### BQ 4.2
+**Question:** 
+
+**Justification:** 
+
 # Type 5
 ### BQ 5.1
 **Question:** How long did the user spend time in each stablisment line last week?
 
 **Justification:**  This question is focused on defining what characteristics represent the average costumer to each restaurant/store/etc. At the same time, it is important for user to know how they are spending their time and where. As it is related to data that could be useful for external entities and it is related to give a good user experience to users by data logs about their activity, this question is type 2 and type 4.
+
+### BQ 5.2
+**Question:** 
+
+**Justification:** 
