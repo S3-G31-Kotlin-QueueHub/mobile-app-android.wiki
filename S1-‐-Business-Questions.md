@@ -71,4 +71,4 @@
 ### BQ 5.2
 **Question:** How does the estimated wait time in the queue correlate with the actual waiting time for establishments visited in the last month?
 
-**Justification:** This question combines aspects of Type 3, analyzing the relationship between estimated and actual queue times, which influences future feature improvements in calculating waiting times, and Type 4, by providing insights to establishments about how their wait times might be affected by peak hours.
+**Justification:** This question combines aspects of Type 3, analyzing the relationship between estimated and actual queue times, which influences future feature improvements in calculating waiting times, and Type 4, by providing insights to establishments about how their wait times might be affected by their operative decisions.
