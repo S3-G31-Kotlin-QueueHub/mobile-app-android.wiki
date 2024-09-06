@@ -1,5 +1,5 @@
 # Quality scenario 1
-
+*Author: Samuel Jimenez*
 | **Quality scenario 1**   | Description |
 |--------------------------|-------------------|
 | **Quality attributes:**  |                   |
@@ -8,7 +8,7 @@
 | **System reaction:**     |                   |
 
 # Quality scenario 2
-
+*Author: Samuel Jimenez*
 | **Quality scenario 2**   | Description |
 |--------------------------|-------------------|
 | **Quality attributes:**  |                   |
