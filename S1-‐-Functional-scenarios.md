@@ -1,1 +1,10 @@
-[Max  5  points] Provide FSfunctional  scenariosfor  your  solution.  Thesescenariosare  described  using  the  book’s  framework  (user  action,  system response and execution context).(This is evaluated in the Wiki).FS:a.At least 12 functional scenarios for the group of 6b.At least 10 functional scenarios for the group of 5c.At least 8 functional scenarios for the group of 4d.At least 6 functional scenarios for the group of 
+# Functional Scenario 1
+* Author: Samuel Jimenez *
+As a undergraduated student I want to see how long is the waiting in restaurants near to me without arrive at the place, so I can decide where place is more convenience to enter the waiting line --- Swipe thought the restaurants list to see its current information such as waitlist status and location.
+# Functional Scenario 2
+* Author: Samuel Jimenez *
+As a full-time doctor, when I have free time I need to see recommendations of places based on queue time, so I can choose the place with the shortest wait time. --- Tapping on recommended places nearby.
+# Functional Scenario 3
+# Functional Scenario 4
+# Functional Scenario 5
+# Functional Scenario 6
