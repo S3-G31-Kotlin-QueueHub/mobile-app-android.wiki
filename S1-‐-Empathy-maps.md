@@ -1,5 +1,3 @@
-[Max  5 points]Describe XYempathy  mapsfor  your  problem.  You  must include  an  answer  for  the  Thinks,  Sees,  Feels  and  Does  sections  relating each  answer  to  the  problems  that  were  chosen  (This  is  evaluated  in  the Wiki).
-
 ## Nicolas Perez Teran
 
 We are emphatizying with a medicine student called Maria Eslava.
