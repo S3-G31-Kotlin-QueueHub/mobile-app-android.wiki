@@ -1,1 +1,11 @@
-Provide QSquality  scenariosfor  your  solution.  These scenarios are described with the book’s framework in mind (scenario name, quality  attributes,  app  status  and  context,  changes  in  the  context  and system reaction). (This is evaluated in the Wiki).QS:a.At least 12 quality scenarios for the group of 6b.At least 10 quality scenarios for the group of 5c.At least 8 quality scenarios for the group of 4d.At least 6 quality scenarios for the group of 
+# Quality scenario 1
+| **Scenario name:** | s |
+| ** Quality attributes: ** | s |
+| ** App status and context: ** | s |
+| ** Changes in the context: ** | s |
+| ** System reaction: ** |  s|
+# Quality scenario 2
+# Quality scenario 3
+# Quality scenario 4
+# Quality scenario 5
+# Quality scenario 6
