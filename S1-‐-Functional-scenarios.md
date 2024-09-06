@@ -1,12 +1,18 @@
 # Functional Scenario 1
 *Author: Samuel Jimenez*
-<br>As a undergraduated student I want to see how long is the waiting in restaurants near to me without arrive at the place, so I can decide where place is more convenience to enter the waiting line --- Swipe thought the restaurants list to see its current information such as waitlist status and location.
-- Action Abrir cuenta  de ahorros
-- Respusta del sistema El sis recibe la solicitud del usuario y le envía información detallada
-- Contexto de ejecución El usuario está usando la aplicación desde su celular con la conexión estable
+<br>
+- Action: Swipe thought the restaurants list to see its current information such as waitlist status and location.
+- System response: The system must list the information of restaurants with the calculated waiting time for each restaurant, people in queue and the distance.
+- Context: The user is browsing in the map to near stores with enough internet connection and his localization active.
+
 # Functional Scenario 2
 *Author: Samuel Jimenez*
-<br>As a full-time doctor, when I have free time I need to see recommendations of places based on queue time, so I can choose the place with the shortest wait time. --- Tapping on recommended places nearby.
+<br>
+As a full-time doctor, when I have free time, I need to see recommendations of places based on queue time, so I can choose the place with the shortest wait time. --- Tapping on recommended places nearby.
+- Action: Tapping on recommended places nearby and place my available time to wait.
+- System response: The system must list the information of restaurants which his calculated estimated waiting time is less than the waiting time that is disposed to wait the user.
+- Context: The user is browsing in the app and tap the recommended places nearby button, he puts its available waiting time and search. The user has enough internet connection and is close to establishments.
+
 # Functional Scenario 3
 *Author: Carlos Muñoz*
 <br> As an operation manager,
