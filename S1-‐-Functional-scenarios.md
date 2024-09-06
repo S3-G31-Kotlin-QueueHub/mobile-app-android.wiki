@@ -5,6 +5,11 @@
 *Author: Samuel Jimenez*
 <br>As a full-time doctor, when I have free time I need to see recommendations of places based on queue time, so I can choose the place with the shortest wait time. --- Tapping on recommended places nearby.
 # Functional Scenario 3
+*Author: Carlos Muñoz*
+<br> As an operation manager,
+I require to obtain insights from queue attention of my business, so I can take decision that improve the customer experience. --- Tapping to ask for detailed plots from the insights.
 # Functional Scenario 4
+*Author: Carlos Muñoz*
+<br> As a student who has a part-time job. I want to queue remotely, so I can reduce my wait time and not have to travel to the location to get a turn. --- Tapping to take a turn in a queue.
 # Functional Scenario 5
 # Functional Scenario 6
