@@ -21,7 +21,7 @@ The app offers a range of features to enhance the user experience and improve qu
 
 The revenue model of our proposed solution consists of a subscription model such as Software as a Service (SaaS) and data monetization.
 
-In the first model, we offer different plans depending on the business requirements. For example, we will think about offering a basic level with the possibility to make use of a certain number of turns for them customers. Another level could use a higher number of turns and the feature of getting information directly from the application. The final level could use an unlimited number of turns and could get additional information and insights from the application. These subscriptions could be monthly and yearly. 
+In the first model, we offer different plans depending on the business requirements. For example, we will think about offering a basic level with the possibility to make use of a certain number of turns for their customers. Another level could use a higher number of turns and the feature of getting information directly from the application. The final level could use an unlimited number of turns and could get additional information and insights from the application. These subscriptions could be monthly and yearly. 
 
 The second model, data monetization, involves collecting anonymous user data, such as patterns of use, places that customers frequent and queue, how long customers spend in a particular queue, and ratings of different places. This data and information can be useful for various companies that want to improve their customer service. Obviously, the user will be informed about the data collected.
 
