@@ -9,12 +9,12 @@
 
 # Quality scenario 2
 *Author: Samuel Jimenez*
-| **Quality scenario 2**   | Description |
+| **Quality scenario 2**   | Resilient Data in unstable connections enviroments |
 |--------------------------|-------------------|
-| **Quality attributes:**  |                   |
-| **App status and context:** |                |
-| **Changes in the context:** |               |
-| **System reaction:**     |                   |
+| **Quality attributes:**  | Eventual connectivity, resilience |
+| **App status and context:** | The user open the map and tries to see the waiting time in order to join into queue |
+| **Changes in the context:** |   The user is walking down the street and, due to movement, is experiencing a poor connection and could disrupt in the download of current data in restaurants|
+| **System reaction:**     | The app is designed to secure and validate the data and if the user is experienced low connection the app will turn off the possibility to join in a queue while the connection is low. However the user can see the latest estimated waiting time  |
 
 # Quality scenario 3
 
