@@ -1,5 +1,5 @@
 # Functional Scenario 1
-* Author: Samuel Jimenez *
+*Author: Samuel Jimenez*
 As a undergraduated student I want to see how long is the waiting in restaurants near to me without arrive at the place, so I can decide where place is more convenience to enter the waiting line --- Swipe thought the restaurants list to see its current information such as waitlist status and location.
 # Functional Scenario 2
 * Author: Samuel Jimenez *
