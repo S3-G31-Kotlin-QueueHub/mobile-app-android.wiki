@@ -1,5 +1,3 @@
-Provide a total of 14business questions using the following restrictions (This is evaluated in the Wiki):a.At least 2type 1questions b.At least 4type 2questions c.At least 4type 3questionsd.At least 2type 4questionse.At least 2type 5questions
-
 # Type 1
 ### BQ 1.1
 **Question:** Which feature of app represent the most average loading time into the app?
@@ -46,31 +44,31 @@ Provide a total of 14business questions using the following restrictions (This i
 ### BQ 3.3
 **Question:** How much time does the user spend in the recommended places view feature? 
 
-**Justification:** This question is way to evaluate the time that people take to use this feature to decide what to do with it. Since it is related to define if a functuaility should be removed or not, it is a type 3. 
+**Justification:** This question is way to evaluate the time that people take to use this feature to decide what to do with it. Since it is related to define if a functionality should be removed or not, it is a type 3. 
 
 ### BQ 3.4
-**Question:** 
+**Question:** What percentage of users leave a review after receiving service at a restaurant?
 
-**Justification:** 
+**Justification:** This question allows us to know if the reviews in our app will be successful when users choose a restaurant. A low percentage indicates that the reviews are not reliable, and the feature could either be removed or promoted in another way. It is a type 3.
 
 # Type 4 
 ### BQ 4.1
 **Question:** What are the main frames hours in which the biggest amount of people arrives to the commercial point the weekends of the last year?
 
-**Justification:** This question is related to evaluate and analize people's shopping patterns on weekends which is really useful for stores/restaurants/etc because they can get profits by taking new decisions to define when they have to prepare for critical hours or not. As this is a way to use the collected data, it is type 4.
+**Justification:** This question is related to evaluate and analyze people's shopping patterns on weekends which is really useful for stores/restaurants/etc because they can get profits by taking new decisions to define when they have to prepare for critical hours or not. As this is a way to use the collected data, it is type 4.
 
 ### BQ 4.2
-**Question:** 
+**Question:** What were the main points in commerce in Bogotá last month?
 
-**Justification:** 
+**Justification:** This question provides us with significant knowledge about commerce points in Bogotá. The application will collect data from user activity, and this data indicates the main points of commerce in Bogotá. With that information, businesses can, after analysis, decide where to open a restaurant. It is type 4.
 
 # Type 5
 ### BQ 5.1
-**Question:** How long did the user spend time in each stablisment line last week?
+**Question:** How long did the user spend time in each stablishment line last week?
 
-**Justification:**  This question is focused on defining what characteristics represent the average costumer to each restaurant/store/etc. At the same time, it is important for user to know how they are spending their time and where. As it is related to data that could be useful for external entities and it is related to give a good user experience to users by data logs about their activity, this question is type 2 and type 4.
+**Justification:** This question is focused on defining what characteristics represent the average costumer to each restaurant/store/etc. At the same time, it is important for user to know how they are spending their time and where. As it is related to data that could be useful for external entities and it is related to give a good user experience to users by data logs about their activity, this question is type 2 and type 4.
 
 ### BQ 5.2
-**Question:** 
+**Question:** How does the estimated wait time in the queue correlate with the actual waiting time for establishments visited in the last month?
 
-**Justification:** 
+**Justification:** This question combines aspects of Type 3, analyzing the relationship between estimated and actual queue times, which influences future feature improvements in calculating waiting times, and Type 4, by providing insights to establishments about how their wait times might be affected by peak hours.
