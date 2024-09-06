@@ -8,7 +8,6 @@
 # Functional Scenario 2
 *Author: Samuel Jimenez*
 <br>
-As a full-time doctor, when I have free time, I need to see recommendations of places based on queue time, so I can choose the place with the shortest wait time. --- Tapping on recommended places nearby.
 - Action: Tapping on recommended places nearby and place my available time to wait.
 - System response: The system must list the information of restaurants which his calculated estimated waiting time is less than the waiting time that is disposed to wait the user.
 - Context: The user is browsing in the app and tap the recommended places nearby button, he puts its available waiting time and search. The user has enough internet connection and is close to establishments.
