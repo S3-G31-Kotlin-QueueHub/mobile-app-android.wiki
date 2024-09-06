@@ -12,8 +12,8 @@ I require to obtain insights from queue attention of my business, so I can take 
 *Author: Carlos Muñoz*
 <br> As a student who has a part-time job. I want to queue remotely, so I can reduce my wait time and not have to travel to the location to get a turn. --- Tapping to take a turn in a queue.
 # Functional Scenario 5
-*Author: Nicolas Perez
+*Author: Nicolas Perez*
 <br> As a retired old man, since I've previously entered a virtual queue, I want to see a notification telling me it's my turn, so I can go to the place to receive my order. --- Swipping to see the notification in the main screen
 # Functional Scenario 6
-*Author: Nicolas Perez
+*Author: Nicolas Perez*
 <br> Research professor: As a research professor, since I previously entered a virtual queue, I want to see what my actual turn is and the number of people in the queue, so I can be more productive and do something else I need to do while I wait. --- Tapping to get information about the current queue
