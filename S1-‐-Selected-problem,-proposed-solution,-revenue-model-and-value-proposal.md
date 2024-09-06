@@ -17,6 +17,6 @@ By virtualizying the reservation process, it allows users to manage their wait t
 
 The app offers a range of features to enhance the user experience and improve queue management. It includes a robust login system that maintains user information across devices and dynamically calculates average wait times for different companies. Users receive reminders via SMS, WhatsApp, or push notifications when their turn is approaching. QueueHub also recommends locations based on wait times, provides real-time queue information, and features an interactive map for easy navigation. Companies benefit from detailed statistics and insights into queue management, while users can leave reviews, rate service quality, and make reservations at any time, with a limit on the number of reservations per person.
 
-#Revenue model
+# Revenue model
 
-#Value proposal
+# Value proposal
