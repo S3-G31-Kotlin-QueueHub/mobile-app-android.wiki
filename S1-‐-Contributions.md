@@ -15,7 +15,7 @@
 - MS4: Contribute to analytics persona. 
 - MS4: 2 PAS.
 - MS4: Contribute to context canvas.
-- MS4: 4 Business Questions
+- MS4: 6 Business Questions
 - MS4: Contribute to VD Map
 - S1: Contribute to ethics video.
 - S1: 2 Quality Scenarios.
@@ -39,7 +39,7 @@
 * MS4: Contribute to analytics persona.
 * MS4: Contribute with 2 PAS.
 * MS4: Contribute to context canvas.
-* MS4: 4 Business Questions.
+* MS4: 3 Business Questions and justification.
 * MS4: Contribute to VD Map
 * S1: Contribute to ethics video.
 * S1: Develop 2 Quality Scenarios.
@@ -65,7 +65,7 @@
 - MS4: Contribute to analytics persona. 
 - MS4: 2 PAS.
 - MS4: Contribute to context canvas.
-- MS4: 4 Business Questions
+- MS4: 3 Business Questions
 - MS4: Contribute to VD Map
 - S1: Contribute to ethics video.
 - S1: 2 Quality Scenarios.
