@@ -15,7 +15,7 @@
 - MS4: Contribute to analytics persona. 
 - MS4: 2 PAS.
 - MS4: Contribute to context canvas.
-- MS4: 6 Business Questions
+- MS4: 5 Business Questions
 - MS4: Contribute to VD Map
 - S1: Contribute to ethics video.
 - S1: 2 Quality Scenarios.
