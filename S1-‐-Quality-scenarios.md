@@ -23,16 +23,16 @@
 | **Quality attributes:**  | Internationalization, usability |
 | **App status and context:** |  The mobile app displays an active queue where the user is located and the information is in English |
 | **Changes in the context:** |  The user changes their device language to Spanish while the app is in background|
-| **System reaction:**     |  The app detects the language change. The app immediately changes all items to Spanish without having to restart. It maintains the queue position and relevant information. This includes items such as date, time, and other formats. |
+| **System reaction:**     |  The app detects the language change. The app immediately changes all items to Spanish without having to restart. It maintains the queue position and relevant information. This includes items such as date, time, and other formats |
 
 # Quality scenario 4
 *Author: Carlos Muñoz*
 | **Quality scenario 4**   | Low battery in the phone |
 |--------------------------|-------------------|
-| **Quality attributes:**  |                   |
-| **App status and context:** |                |
-| **Changes in the context:** |               |
-| **System reaction:**     |                   |
+| **Quality attributes:**  | Resilience, battery consumption, performance |
+| **App status and context:** | The mobile app is using while the user smartphone has 10% of battery and the battery saver is on  |
+| **Changes in the context:** | The battery of the user smartphone drops below 10% of battery|
+| **System reaction:**     | The application changes to a low-power mode. This means that the fresh rate will be reduced, some areas of the view can change to black, and non-essential features will be disable. To avoid issues of like an unexpected close due to low performance, the app state is saved locally |
 
 # Quality scenario 5
 
