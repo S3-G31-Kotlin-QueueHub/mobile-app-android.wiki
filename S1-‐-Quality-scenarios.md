@@ -35,7 +35,7 @@
 | **System reaction:**     | The application changes to a low-power mode. This means that the fresh rate will be reduced, some areas of the view can change to black, and non-essential features will be disable. To avoid issues of like an unexpected close due to low performance, the app state is saved locally |
 
 # Quality scenario 5
-*Author: Carlos Muñoz*
+*Author: Nicolas Perez*
 | **Quality scenario 5**   | Power off while on a queue |
 |--------------------------|-------------------|
 | **Quality attributes:**  |          Resilience, data persistence         |
@@ -44,7 +44,7 @@
 | **System reaction:**     |         Upon powering on the phone again, the app will retrieve the last known state from a local cache or server and restore the user's position in the queue. The app provides a notification indicating the restored queue position and any changes that may have occurred while the phone was off. If the user is removed from the queue due to inactivity, the app will inform them and provide options to rejoin the queue.          |
 
 # Quality scenario 6
-*Author: Carlos Muñoz*
+*Author: Nicolas Perez*
 | **Quality scenario 6**   | Sudden crash while on a queue |
 |--------------------------|-------------------|
 | **Quality attributes:**  |       Resilience, Data recovery            |
