@@ -28,7 +28,13 @@
 
 # Functional Scenario 5
 *Author: Nicolas Perez*
-<br> As a retired old man, since I've previously entered a virtual queue, I want to see a notification telling me it's my turn, so I can go to the place to receive my order. --- Swipping to see the notification in the main screen
+<br> 
+- Action: As a retired old man, since I've previously entered a virtual queue, I want to see a notification telling me it's my turn, so I can go to the place to receive my order. Swipping to see the notification in the main screen
+- System Response: The app shows me a banner notification with information about my turn 
+- Context: The user has an old phone and he does not know how to use it. He is leading to the place..
 # Functional Scenario 6
 *Author: Nicolas Perez*
-<br> Research professor: As a research professor, since I previously entered a virtual queue, I want to see what my actual turn is and the number of people in the queue, so I can be more productive and do something else I need to do while I wait. --- Tapping to get information about the current queue
+<br> 
+- Action: As a research professor, since I previously entered a virtual queue, I want to see what my actual turn is and the number of people in the queue, so I can be more productive and do something else I need to do while I wait. So I'm tapping the Queue button to get information about the current queue
+- System response: The app displays a screen that shows informations about the current queue.
+- Context: The user has internet connection and he is in his office doing something else, he is nearby the store.
