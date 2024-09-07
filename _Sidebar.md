@@ -6,6 +6,7 @@
 - [MS2](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS2)
 - [MS3](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS3)
 - [MS4](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS4)
+- [Sprint 1 Deliverable](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/Sprint-1-%E2%80%90-Entrega-final)
 ## Sprint 2
 - [MS5](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS5)
 ## Sprint 3
