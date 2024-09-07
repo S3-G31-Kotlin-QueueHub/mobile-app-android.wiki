@@ -26,8 +26,8 @@
 | **System reaction:**     |  The app detects the language change. The app immediately changes all items to Spanish without having to restart. It maintains the queue position and relevant information. This includes items such as date, time, and other formats. |
 
 # Quality scenario 4
-
-| **Quality scenario 4**   | Description |
+*Author: Carlos Muñoz*
+| **Quality scenario 4**   | Low battery in the phone |
 |--------------------------|-------------------|
 | **Quality attributes:**  |                   |
 | **App status and context:** |                |
