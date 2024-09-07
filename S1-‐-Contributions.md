@@ -35,16 +35,16 @@
 * MS3: Develop Empathy Map of prospective user - Paola Ortega
 * MS3: Contribute of design personas
 * MS3: Contribute of description of the solution
-* MS4: Contribute to description of problem and solution.
-* MS4: Contribute to analytics persona.
-* MS4: Contribute with 2 PAS.
-* MS4: Contribute to context canvas.
-* MS4: 3 Business Questions and justification.
+* MS4: Contribute to description of problem and solution
+* MS4: Contribute to analytics persona
+* MS4: Contribute with 2 PAS
+* MS4: Contribute to context canvas
+* MS4: 3 Business Questions and justification
 * MS4: Contribute to VD Map
-* S1: Contribute to ethics video.
-* S1: Develop 2 Quality Scenarios.
-* S1: Develop 2 Functional Scenarios.
-* S1: Add 1 Business Question.
+* S1: Contribute to ethics video
+* S1: Develop 2 Quality Scenarios
+* S1: Develop 2 Functional Scenarios
+* S1: Add 1 Business Question
 * S1: Modify VD Map
 
 
