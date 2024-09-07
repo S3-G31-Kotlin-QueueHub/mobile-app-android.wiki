@@ -17,13 +17,13 @@
 | **System reaction:**     | The app is designed to secure and validate the data and if the user is experienced low connection the app will turn off the possibility to join in a queue while the connection is low. However the user can see the latest estimated waiting time  |
 
 # Quality scenario 3
-
-| **Quality scenario 3**   | Description |
+*Author: Carlos Muñoz*
+| **Quality scenario 3**   | User changes device language while in queue|
 |--------------------------|-------------------|
-| **Quality attributes:**  |                   |
-| **App status and context:** |                |
-| **Changes in the context:** |               |
-| **System reaction:**     |                   |
+| **Quality attributes:**  | Internationalization, usability |
+| **App status and context:** |  The mobile app displays an active queue where the user is located and the information is in English |
+| **Changes in the context:** |  The user changes their device language to Spanish while the app is in background|
+| **System reaction:**     |  The app detects the language change. The app immediately changes all items to Spanish without having to restart. It maintains the queue position and relevant information. This includes items such as date, time, and other formats. |
 
 # Quality scenario 4
 
