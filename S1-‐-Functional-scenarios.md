@@ -14,11 +14,12 @@
 
 # Functional Scenario 3
 *Author: Carlos Muñoz*
-<br> As an operation manager,
-I require to obtain insights from queue attention of my business, so I can take decision that improve the customer experience. --- Tapping to ask for detailed plots from the insights.
+<br> As an operation manager, I require to obtain insights from queue attention of my business. I go to the insights views, and navigate to “Queues” section, tapping a range of time. The application generates reports that shows me information like customer wait time, time band and rush hours. The user is working from his phone, and the system use real time data coming from backend services of the application.
+
 # Functional Scenario 4
 *Author: Carlos Muñoz*
-<br> As a student who has a part-time job. I want to queue remotely, so I can reduce my wait time and not have to travel to the location to get a turn. --- Tapping to take a turn in a queue.
+<br> As a student with a part-time job, I want to queue remotely to reduce my waiting time and not have to travel to the location to get a turn. I open the app and see and interactive map that allows to me tap and select an establishment and queue. The application gives to me a confirmation and now I can track my position of the queue in real time. The user is using his phone, has internet connection and is close to the establishment. 
+
 # Functional Scenario 5
 *Author: Nicolas Perez*
 <br> As a retired old man, since I've previously entered a virtual queue, I want to see a notification telling me it's my turn, so I can go to the place to receive my order. --- Swipping to see the notification in the main screen
