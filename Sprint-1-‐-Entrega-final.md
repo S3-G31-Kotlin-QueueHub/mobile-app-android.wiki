@@ -8,3 +8,6 @@
 - [Functional scenarios](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/S1-%E2%80%90-Functional-scenarios)
 - [Quality scenarios](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/S1-%E2%80%90-Quality-scenarios)
 - [Contributions](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/S1-%E2%80%90-Contributions)
+- [Ethics Video](https://uniandes-my.sharepoint.com/:v:/g/personal/n_perezt2_uniandes_edu_co/EV9GvYXORIZOpa6NmrnbYMABUfmwAdHVMcQcyOexgvjcTA?e=xBpuki&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
+
