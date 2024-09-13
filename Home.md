@@ -8,3 +8,4 @@ Welcome to the ISIS3510-S3-G31 wiki!
 - [Sprint 1 Deliverable](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/Sprint-1-%E2%80%90-Entrega-final)
 # Sprint 2
 - [MS5]()
+- [MS6](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS6)
