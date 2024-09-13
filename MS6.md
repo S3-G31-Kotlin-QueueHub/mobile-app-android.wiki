@@ -1,0 +1,2 @@
+- [Value proposition]()
+- [Decisions of UI/UX design]()
