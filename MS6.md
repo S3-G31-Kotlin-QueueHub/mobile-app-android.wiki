@@ -1,2 +1,2 @@
-- [Value proposition]()
+- [Value proposition](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/Value-proposition)
 - [Decisions of UI/UX design]()
