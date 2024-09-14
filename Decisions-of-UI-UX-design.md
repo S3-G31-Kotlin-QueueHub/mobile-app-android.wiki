@@ -30,6 +30,11 @@ We use the icons provided by Material Design 3. In some cases, we add a neomorph
 
 ![image](https://github.com/user-attachments/assets/49cec7b6-5ec6-4320-a20a-9a5113018fc7)
 
+## Images
+At the moment we only use one type of images, which are stock photos.
+
+![image](https://github.com/user-attachments/assets/7190b72b-806b-4bbe-8696-dd7c36493f8d)
+
 
 # UI prototype 
 To see our UI prototype in more detail here is the link: [UI prototype](https://www.figma.com/design/hrmvQlu07990gIKjomnFtj/QueueHub?node-id=0-1&t=JbX5suLgN2kU5oD6-1)
