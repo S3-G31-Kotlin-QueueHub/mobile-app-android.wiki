@@ -20,9 +20,20 @@
 * #FFFFFF (White): It serves to provide contrast to darker and more colorful elements.
 
 # Fonts
+We chose two fonts. The first, Poppins Bold, is used for titles and sections with a higher hierarchy. The second, Roboto, is used for normal text. It is legible and basic.
+
 ![image](https://github.com/user-attachments/assets/aacd2475-8e53-4a3e-b7f2-048dab179004)
 
-
 # Icons and images 
+## Icons
+We use the icons provided by Material Design 3. In some cases, we add a neomorphism style.
+
+![image](https://github.com/user-attachments/assets/49cec7b6-5ec6-4320-a20a-9a5113018fc7)
+
+
 # UI prototype 
+To see our UI prototype in more detail here is the link: [UI prototype](https://www.figma.com/design/hrmvQlu07990gIKjomnFtj/QueueHub?node-id=0-1&t=JbX5suLgN2kU5oD6-1)
+
+![image](https://github.com/user-attachments/assets/5d2cbff9-afef-4342-826e-66f64a8cf871)
+
 # Navigational patterns
