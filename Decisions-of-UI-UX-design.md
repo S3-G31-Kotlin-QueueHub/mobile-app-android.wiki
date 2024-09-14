@@ -42,3 +42,8 @@ To see our UI prototype in more detail here is the link: [UI prototype](https://
 ![image](https://github.com/user-attachments/assets/5d2cbff9-afef-4342-826e-66f64a8cf871)
 
 # Navigational patterns
+Our main navigational pattern consist on Navigation Bar.
+
+![Queues_updated](https://github.com/user-attachments/assets/834bf474-ff89-4800-8ca8-b549e761a066)
+
+It basically consists of tabs at the bottom that allow the user to switch between different sections. Each icon has an icon label that makes it intuitive for the users. This makes it possible for the user to navigate the app efficiently while keeping the main areas of the app easily accessible.
