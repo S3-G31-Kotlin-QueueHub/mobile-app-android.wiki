@@ -39,6 +39,14 @@ At the moment we only use one type of images, which are stock photos.
 # UI prototype 
 To see our UI prototype in more detail here is the link: [UI prototype](https://www.figma.com/design/hrmvQlu07990gIKjomnFtj/QueueHub?node-id=0-1&t=JbX5suLgN2kU5oD6-1)
 
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/865272c7-467c-4d63-b088-a390a9762f2b">
+
+<img width="693" alt="image" src="https://github.com/user-attachments/assets/864cee86-4918-4777-9265-2c2b5c6f20d5">
+
+<img width="679" alt="image" src="https://github.com/user-attachments/assets/73ec09bc-4f68-4129-af14-fa2585cacfb4">
+
+<img width="672" alt="image" src="https://github.com/user-attachments/assets/9cc89b5b-a9e7-4ab3-950e-a517a88dd7b4">
+
 ![image](https://github.com/user-attachments/assets/5d2cbff9-afef-4342-826e-66f64a8cf871)
 
 # Navigational patterns
