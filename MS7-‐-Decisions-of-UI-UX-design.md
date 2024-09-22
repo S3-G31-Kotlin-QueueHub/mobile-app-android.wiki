@@ -30,6 +30,10 @@ We use the icons provided by Material Design 3. In some cases, we add a neomorph
 
 ![image](https://github.com/user-attachments/assets/49cec7b6-5ec6-4320-a20a-9a5113018fc7)
 
+### Rationale for Icons
+
+The integration of Material Design 3 icons is in line with QueueHub’s style. These icons offer a wide variety and are widely recognized. This can help make the app more intuitive to navigate. Moreover, the use of these icons represents a modern aesthetic because they are part of Google’s latest design language. Furthermore, the decision to mix the neuromorphic style with Material Design 3 icons helps the brand to adopt a distinctive look. Furthermore, it gives a 3D effect, adding depth and tactility. The result is a more engaging and interactive interface that creates a connection with users. In conclusion, QueueHub achieves a distinctive brand identity through good quality and user experience.
+
 ## Images
 At the moment we only use one type of images, which are stock photos.
 
