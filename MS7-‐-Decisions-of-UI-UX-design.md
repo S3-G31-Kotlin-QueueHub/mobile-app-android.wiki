@@ -62,8 +62,24 @@ To see our UI prototype in more detail here is the link: [UI prototype](https://
 ![image](https://github.com/user-attachments/assets/5d2cbff9-afef-4342-826e-66f64a8cf871)
 
 # Navigational patterns
-Our main navigational pattern consist on Navigation Bar.
 
-![Queues_updated](https://github.com/user-attachments/assets/834bf474-ff89-4800-8ca8-b549e761a066)
+Our application is easy to use for every user because it's navigation is simple and easy to understand. Here you can find a navigational tree that shows how is the screen flow on out app.
 
-It basically consists of tabs at the bottom that allow the user to switch between different sections. Each icon has an icon label that makes it intuitive for the users. This makes it possible for the user to navigate the app efficiently while keeping the main areas of the app easily accessible.
+<img width="1199" alt="image" src="https://github.com/user-attachments/assets/b663becf-2df8-45a8-8777-7830dbfa27ad">
+
+Our main navigational patterns are the following
+
+- **Navigation bar:** It consists of tabs located at the bottom of the screen, allowing users to switch between different sections. Each tab is labeled with an intuitive icon, such as Home, Map, Recommended, and Queue. This design improves navigation by providing easy access to different sections, making it more convenient for users to switch between by only tapping on each icon.
+
+<img width="617" alt="image" src="https://github.com/user-attachments/assets/1f0c22c4-7be8-4d01-8f7b-5a76962cd8ee">
+
+
+- **Scrollable content:** Given that users may visit several places over a month or more, we recommend the ability to scroll through a list of suggested places to visit. This scrollable pattern is applied to screens such as Queue, Recommended, Reviews, and Profile (where users can view their recently visited and most visited places). Users simply need to scroll down to load more options, making the search process quick, easy, and efficient.
+
+<img width="340" alt="image" src="https://github.com/user-attachments/assets/fac928f2-97b2-40b6-baab-93009ca615cb">
+
+
+- **Section components:** To simplify the presentation of each establishment's details, a global card component was implemented to display a summary of each place. This card component is shown in a list format, allowing users to browse and select the places they need. The cards display key information such as the name, icon, distance, and rating of each location, enabling users to explore multiple options without being overwhelmed by unnecessary details.
+<img width="337" alt="image" src="https://github.com/user-attachments/assets/c0033b6b-bcd1-48d7-a62b-7e2d4fd4b3ff">
+
+
