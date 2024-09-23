@@ -24,6 +24,14 @@ We chose two fonts. The first, Poppins Bold, is used for titles and sections wit
 
 ![image](https://github.com/user-attachments/assets/aacd2475-8e53-4a3e-b7f2-048dab179004)
 
+## Rationale for fonts
+
+In our design process the choose of our fonts was crucially to make the identity of QueueHub. We concentrate in show a modern app while enhancing user experience. We want with our fonts improve the readability, takes care of user experience and UI/UX patters. For that reasons we choose each one of these fonts: 
+
+- Poppins Bold: Poppins was chosen for its readability and its modern esthetic. Also, Poppins is effective in tittles or headers, highlighting information in a clear and striking way, for that reason we use that font in our tittles and headers. Poppins have a geometric design which allow to reflect a vanguard app, with a modern and futurist app.
+
+- Roboto: Roboto enhance the readability of the information because is a sans-serif optimized for screens font. Also, Roboto is known for its flexibility that allows in different purposes. In other way, Roboto is a modern font because have a minimalist design, that give a comfortable sensation to user. And in addition, Roboto is optimized for Android, which is valuable in our Kotlin application.
+
 # Icons and images 
 ## Icons
 We use the icons provided by Material Design 3. In some cases, we add a neomorphism style.
