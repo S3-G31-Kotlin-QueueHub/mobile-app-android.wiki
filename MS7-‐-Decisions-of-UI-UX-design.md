@@ -48,19 +48,6 @@ At the moment we only use one type of images, which are stock photos.
 ![image](https://github.com/user-attachments/assets/7190b72b-806b-4bbe-8696-dd7c36493f8d)
 
 
-# UI prototype 
-To see our UI prototype in more detail here is the link: [UI prototype](https://www.figma.com/design/hrmvQlu07990gIKjomnFtj/QueueHub?node-id=0-1&t=JbX5suLgN2kU5oD6-1)
-
-<img width="681" alt="image" src="https://github.com/user-attachments/assets/865272c7-467c-4d63-b088-a390a9762f2b">
-
-<img width="693" alt="image" src="https://github.com/user-attachments/assets/864cee86-4918-4777-9265-2c2b5c6f20d5">
-
-<img width="679" alt="image" src="https://github.com/user-attachments/assets/73ec09bc-4f68-4129-af14-fa2585cacfb4">
-
-<img width="672" alt="image" src="https://github.com/user-attachments/assets/9cc89b5b-a9e7-4ab3-950e-a517a88dd7b4">
-
-![image](https://github.com/user-attachments/assets/5d2cbff9-afef-4342-826e-66f64a8cf871)
-
 # Navigational patterns
 
 Our application is easy to use for every user because it's navigation is simple and easy to understand. Here you can find a navigational tree that shows how is the screen flow on out app.
@@ -83,3 +70,24 @@ Our main navigational patterns are the following
 <img width="337" alt="image" src="https://github.com/user-attachments/assets/c0033b6b-bcd1-48d7-a62b-7e2d4fd4b3ff">
 
 
+## Rationale for Navigation Patterns
+
+The navigational patterns in this app are designed to create a seamless and intuitive user experience, especially for those who need to wait in lines. The Navigation Bar, positioned at the bottom of the screen, allows users to easily switch between key sections. This design enables any user to navigate between screens with just a single tap, reducing effort and increasing navigation speed.
+
+The implementation of Scrollable Content recognizes the dynamic nature of user interactions. As users often visit multiple places over time, scrollable content provides a continuous browsing experience without the need to press buttons for more content, avoiding pagination that can complicate user interactions with additional taps. QueueHub promotes the easy and efficient search for establishments by allowing users to scroll through different points of interest. This intuitive approach enhances user satisfaction while using the app.
+
+The use of Section Components further enhances the interface by presenting key information in a clear and concise format. A global card component summarizes each establishment's details into easily digestible cards. This ensures that users can explore multiple options without cognitive overload, making decision-making faster and more efficient. With this approach, we ensure an easy way to review potential establishment options, facilitating quicker decision-making by providing a quick overview of utility and a brief description of each place. In this way, QueueHub implements these navigation patterns to streamline the user journey, balancing functionality and simplicity, allowing for efficient and intuitive interactions with the app’s core features
+
+
+# UI prototype 
+To see our UI prototype in more detail here is the link: [UI prototype](https://www.figma.com/design/hrmvQlu07990gIKjomnFtj/QueueHub?node-id=0-1&t=JbX5suLgN2kU5oD6-1)
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/865272c7-467c-4d63-b088-a390a9762f2b">
+
+<img width="693" alt="image" src="https://github.com/user-attachments/assets/864cee86-4918-4777-9265-2c2b5c6f20d5">
+
+<img width="679" alt="image" src="https://github.com/user-attachments/assets/73ec09bc-4f68-4129-af14-fa2585cacfb4">
+
+<img width="672" alt="image" src="https://github.com/user-attachments/assets/9cc89b5b-a9e7-4ab3-950e-a517a88dd7b4">
+
+![image](https://github.com/user-attachments/assets/5d2cbff9-afef-4342-826e-66f64a8cf871)
