@@ -1,0 +1,1 @@
+# [Architectural Design](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/Architectural-Design)
