@@ -11,4 +11,4 @@
 
 [Screens Developed](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/Screens)
 
-[Backend Developed](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/Backend)
+[Backend Developed](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/Backend-Developed)
