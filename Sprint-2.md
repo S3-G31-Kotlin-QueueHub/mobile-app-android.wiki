@@ -8,3 +8,7 @@
 [Architectural Design](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/Architectural-Design)
 
 [Implemented Features](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/Implemented-Features)
+
+[Screens Developed](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/Screens)
+
+[Backend Developed](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/Backend)
