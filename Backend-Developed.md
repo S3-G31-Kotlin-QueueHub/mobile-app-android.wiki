@@ -74,3 +74,6 @@ Authenticates a user and generates a Bearer token.
 
 ## GET /places/shortest-time-lasthour
 Retrieves information on the average waiting times in the last hour, categorized by time slots.
+
+
+https://github.com/S3-G31-Kotlin-QueueHub/QueueHubBackend/actions/new
