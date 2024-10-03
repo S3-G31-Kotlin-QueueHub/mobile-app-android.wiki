@@ -1,23 +1,30 @@
 # Analytics Pipeline
 
-## Justification
+# New Features of the Analytics Service
 
-Implementing an analytics service is essential for understanding user behavior and the performance of locations. As businesses and organizations seek to optimize their operations, the collection and analysis of data become crucial. 
+The analytics service has been enhanced with new capabilities that allow for a more detailed analysis of user behavior and the popularity of locations. These features include:
 
-1. **Data-Driven Decision Making**: It enables managers and venue owners to make informed decisions about queue management, resource allocation, and enhancing customer experience. By knowing how many people have satisfactorily met their needs and identifying frequent users, strategic adjustments can be made.
+## Zone and Restaurant Analysis
 
-2. **Resource Optimization**: Analyzing user flow and behavior helps identify peak times, allowing organizations to adjust resources accordingly, such as the number of staff in a restaurant or seating availability in a venue.
+1. **Most Frequent Zones**: 
+   - The service now allows for the identification of the most visited zones by users. This helps understand which locations are of greatest interest and where activities are concentrated.
 
-3. **Enhancing Customer Experience**: Gaining insights into user satisfaction and queue duration can lead to measures that improve the overall customer experience, reducing wait times and optimizing processes.
+2. **Most Visited Restaurants**: 
+   - An overall analysis of the most visited restaurants can now be obtained. This information is valuable for restaurant owners, as it reveals which establishments attract the most foot traffic and are popular among users.
 
-## Possible Uses
+3. **Restaurants by User**: 
+   - In addition to general analysis, it is possible to review which restaurants are the most visited by each individual user. This provides a more personalized view of customer behavior, allowing businesses to create specific offers for their most frequent clients.
 
-1. **Customer Flow Analysis**: Businesses can use the collected data to understand how customers interact with their services, identifying behavioral patterns that can be leveraged to enhance the experience.
+## Wait Time Analysis
 
-2. **Marketing Strategy Development**: Insights about frequent users can help create more effective marketing campaigns by directing promotions and offers to the customers who visit the venue most.
+1. **Average Wait Times**: 
+   - The service calculates the average wait times that users experience at each location. This metric is crucial for identifying which establishments have prolonged wait times, which can negatively impact customer satisfaction. With this information, owners can make informed decisions about queue management and resource allocation to enhance the user experience.
 
-3. **Trend Prediction**: By analyzing historical data, organizations can forecast future trends in customer behavior, allowing them to anticipate market needs.
+## User Mobility Traceability
 
-4. **Reporting and Dashboards**: The generation of JSONs with insights allows integration with visualization and analysis tools, where the data can be presented interactively, facilitating performance tracking and evaluation.
+1. **Mobility Traceability**: 
+   - The service generates traceability on user mobility according to the places they frequent. This involves tracking movement patterns, allowing organizations to understand how users navigate between different zones and restaurants. This information is critical for planning marketing strategies, improving customer flow management, and optimizing user experiences.
 
-5. **Efficient Turn Management**: With information on turn duration and user satisfaction, more efficient queue management systems can be designed, minimizing wait times and improving customer turnover.
+## Conclusion
+
+With these new features, the analytics service becomes an even more powerful tool for understanding user behavior and the popularity of locations, facilitating informed decision-making and continuous improvement of the services offered.
