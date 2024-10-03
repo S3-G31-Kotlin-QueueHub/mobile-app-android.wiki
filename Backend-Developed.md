@@ -6,6 +6,14 @@ The backend exposes a variety of endpoints that allow external applications, suc
 
 To ensure the service is scalable and easy to deploy, Docker and Docker Compose were used. These tools containerize the backend service and the PostgreSQL database, allowing for a consistent and isolated environment. Docker Compose orchestrates the creation of multiple virtualized instances that ensure both the backend and database are deployed together, simplifying the overall setup. This structure not only allows for easy scaling and maintenance but also ensures that the service is portable and can be deployed across different environments with minimal configuration.
 
+### How to run it:
+
+To run this project, you must have Docker and Docker Compose on your computer or Vm.
+
+The command is:
+
+docker compose up --build
+
 
 
 Summary of Endpoints and Main Logic:
