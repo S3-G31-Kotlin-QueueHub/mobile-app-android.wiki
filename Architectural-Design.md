@@ -14,4 +14,8 @@ There is the components diagram and deploy architecture of our application, each
 
 ![QueueHub-Page-8](https://github.com/user-attachments/assets/40ed4d22-612a-4fcf-8108-eafd18e9bae5)
 
+# Classes Diagram
 
+In general terms, since we follow the MVVM pattern, this is the class diagram of the application. We use a repository to centralize the access point to information and allow for a local database in the case of places. Topics like authentication are accessed through the user repository. It is worth mentioning that we use DAO for local database access, and we also use the repository pattern and dependency injection throughout our code. For facilities the attributes and specifics views are not shown. 
+
+![QueueHub-Page-9](https://github.com/user-attachments/assets/032310cd-9478-44af-bc07-ff1e3650e892)
