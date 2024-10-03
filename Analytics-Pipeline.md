@@ -21,7 +21,3 @@ Implementing an analytics service is essential for understanding user behavior a
 4. **Reporting and Dashboards**: The generation of JSONs with insights allows integration with visualization and analysis tools, where the data can be presented interactively, facilitating performance tracking and evaluation.
 
 5. **Efficient Turn Management**: With information on turn duration and user satisfaction, more efficient queue management systems can be designed, minimizing wait times and improving customer turnover.
-
-## Conclusion
-
-The analytics service is a powerful tool that, when integrated into an organization's strategy, can transform data into actionable insights, driving continuous improvement and customer satisfaction.
