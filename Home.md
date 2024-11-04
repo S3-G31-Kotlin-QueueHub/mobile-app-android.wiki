@@ -9,3 +9,4 @@ Welcome to the ISIS3510-S3-G31 wiki!
 # [Sprint 2](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/Sprint-2)
 - [MS6](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS6)
 - [MS7](https://github.com/sajimenezr1/ISIS3510-S3-G31/wiki/MS7)
+# [Sprint 3](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/Sprint-3)
