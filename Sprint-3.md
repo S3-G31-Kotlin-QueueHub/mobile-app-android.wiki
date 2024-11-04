@@ -1,0 +1,3 @@
+- [Eventual connectivity strategies]()
+- [List of all the functionalities and design details]()
+- [Ethics video]()
