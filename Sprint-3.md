@@ -1,3 +1,3 @@
-- [Eventual connectivity strategies]()
+- [Eventual connectivity strategies](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/S3-%E2%80%90-Eventual-connectivity-strategies)
 - [List of all the functionalities and design details]()
 - [Ethics video]()
