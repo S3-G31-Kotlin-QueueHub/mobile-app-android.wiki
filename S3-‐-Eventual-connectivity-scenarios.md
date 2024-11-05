@@ -16,21 +16,21 @@
   - **Stored data type:** 
 
 
-## Scenario 2: 
+## Scenario 2: Offline waiting turn
+* **ID:** 2
 
-  - **ID:** 2
-  
-  - **Event description:** 
+* **Event description:** The user is waiting their turn, but the connection is lost
 
-  - **System response:**
+* **System response:** Store the last information about the user turn and show a message indicating the connectivity problem and ask the user to arrive at the place or recover the connection.
 
-  - **Possible Anti-patterns:** 
+* **Possible Anti-patterns:** #3 Non-Informative Message, #1 Blocked Application 
 
-  - **Caching and retrieving strategy:** Network Only.
+* **Caching and retrieving strategy:** Network falling back to cache
 
-  - **Storage type:** 
+* **Storage type:** Cache manager
 
-  - **Stored data type:** 
+* **Stored data type:** Information related to the turn like turn number and current turn number of the queue.
+
 
 
 ## Scenario 3: 
