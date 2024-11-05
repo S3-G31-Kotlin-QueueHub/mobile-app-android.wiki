@@ -58,9 +58,9 @@
 **Justification:** This question is related to evaluate and analyze people's shopping patterns on weekends which is really useful for stores/restaurants/etc because they can get profits by taking new decisions to define when they have to prepare for critical hours or not. As this is a way to use the collected data, it is type 4.
 
 ### BQ 4.2
-**Question:** What were the main points in commerce in Bogotá last month?
+**Question:** What were the places most frequently visited in Bogotá on the last month?
 
-**Justification:** This question provides us with significant knowledge about commerce points in Bogotá. The application will collect data from user activity, and this data indicates the main points of commerce in Bogotá. With that information, businesses can, after analysis, decide where to open a restaurant. It is type 4.
+**Justification:** This question provides us with significant knowledge about places in Bogotá. The application will collect data from user activity, and this data indicates the most profitable kind of stablishment in Bogotá. With that information, businesses can, after analysis, decide where to open a new stablisment, that's why it is a type 4.
 
 # Type 5
 ### BQ 5.1
