@@ -49,21 +49,25 @@
 
   - **Stored data type:** 
 
+
 ## Scenario 4: 
 
-  - **ID:** 4
+  - *ID:* 4
   
-  - **Event description:** 
+  - *Event description:*  The user is about to join into a queue of a restaurant. It processes the petition retreiving the place data to send a request to the server, but the connection was lost and it could not be sended.
 
-  - **System response:**
+  - *System response:* The application blocks the botton and shows a message explaining that the connection was lost.
 
-  - **Possible Anti-patterns:** 
+  - *Possible Anti-patterns:* #3 Non-Informative Message. #7 Unavailable functionality after connection recovery.
 
-  - **Caching and retrieving strategy:** Network Only.
+  - *Caching and retrieving strategy:* Network Only.
 
-  - **Storage type:** 
+  - *Storage type:* Local Storage
 
-  - **Stored data type:** 
+  - *Stored data type:* The loaded places by the user is a List of ObjectPlaces that contains information about the place, such as id, name, and address. In this way, when the connectivity is back, the application could send the request after connvection recovery.
+
+
+
 
 
 ## Scenario 5: Offline active turn
@@ -86,17 +90,16 @@
 
 ## Scenario 6: 
 
-  - **ID:** 6
+  - *ID:* 6
   
-  - **Event description:** 
+  - *Event description:* The user is about to see his app profile with his stats. When he enters the screen, the connection was lost and the app can't retrieve data about the user.
 
-  - **System response:**
+  - *System response:* Cancel the retrive operation and get the information stored in the local storage.
 
-  - **Possible Anti-patterns:** 
+  - *Possible Anti-patterns:*  #3 Blocked Application #4 Lost Content
 
-  - **Caching and retrieving strategy:** Network Only.
+  - *Caching and retrieving strategy:* Network falling back to cache
 
-  - **Storage type:** 
+  - *Storage type:* Local Storage
 
-  - **Stored data type:** 
-
+  - *Stored data type:* The app saves information about the user in preferences, and the information in local storage about the common places of an user.
