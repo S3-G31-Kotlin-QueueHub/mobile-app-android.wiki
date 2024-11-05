@@ -105,3 +105,19 @@
   - *Storage type:* Local Storage
 
   - *Stored data type:* The app saves information about the user in preferences, and the information in local storage about the common places of an user.
+
+## Scenario 7: 
+
+  - *ID:* 7
+  
+  - *Event description:* The user goes to home screen to see their common places, but the connection is lost
+
+  - *System response:* A message indicating the network problem appears and the last list of common places is stored in cache
+
+  - *Possible Anti-patterns:*  #3 Non-Informative Message, #1 Blocked Application, #8 Unclear behavior, #4 Lost of content 
+
+  - *Caching and retrieving strategy:* Network falling back to cache
+
+  - *Storage type:* Cache manager
+
+  - *Stored data type:* Map of common places. Every place has information like address, name, city, count of visit.
