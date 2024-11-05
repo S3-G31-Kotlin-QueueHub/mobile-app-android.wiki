@@ -10,8 +10,11 @@ And then, the additional implemented features for this sprint are:
 - Common places of main screen with Firebase.
 - Recommended places with Firebase, additional you are able to list all places in that screen. 
 - Profile screen.
+![WhatsApp Image 2024-11-04 at 23 31 00_da8e054b](https://github.com/user-attachments/assets/32303e40-b89c-4a71-b9b8-5b679891be5a)
 - Wait screen, and logos of application. 
 - Block the automatic rotation in UI.
 - Turn screen. 
+![WhatsApp Image 2024-11-04 at 23 31 01_9ee42d36](https://github.com/user-attachments/assets/a1be209c-8aec-4aff-a973-5521d66a6bc3)
 - Queue management service with Firebase Functions. 
 - Turn notification
+![WhatsApp Image 2024-11-04 at 23 31 01_715322fe](https://github.com/user-attachments/assets/48c028a5-4974-439e-b52d-026d5e9dd6ce)
