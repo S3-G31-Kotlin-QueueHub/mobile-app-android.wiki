@@ -5,3 +5,6 @@ Question: What is the way to get into a queue most frequently used in the last y
 
 BQ 5.1
 Question: How long did the user spend time in each stablishment line last week?
+
+BQ 2.1
+Question: Where are the places most frequently visited in weekends and holidays which have a average waiting time greater than 30 minutes?
