@@ -15,7 +15,6 @@
 
   - **Stored data type:** 
 
-  - **Additional notes:** 
 
 ## Scenario 2: 
 
@@ -33,7 +32,7 @@
 
   - **Stored data type:** 
 
-  - **Additional notes:** 
+
 ## Scenario 3: 
 
   - **ID:** 3
@@ -50,7 +49,6 @@
 
   - **Stored data type:** 
 
-  - **Additional notes:** 
 ## Scenario 4: 
 
   - **ID:** 4
@@ -67,7 +65,7 @@
 
   - **Stored data type:** 
 
-  - **Additional notes:** 
+
 ## Scenario 5: 
 
   - **ID:** 5
@@ -84,7 +82,7 @@
 
   - **Stored data type:** 
 
-  - **Additional notes:** 
+
 
 ## Scenario 6: 
 
@@ -102,4 +100,3 @@
 
   - **Stored data type:** 
 
-  - **Additional notes:** 
