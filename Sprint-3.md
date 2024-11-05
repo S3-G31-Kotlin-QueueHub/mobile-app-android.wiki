@@ -1,3 +1,3 @@
-- [Eventual connectivity scenarios](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/S3-%E2%80%90-Eventual-connectivity-strategies)
+- [Eventual connectivity scenarios](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/S3-%E2%80%90-Eventual-connectivity-scenarios)
 - [List of all the functionalities and design details](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/S3-%E2%80%90-List-of-all-the-functionalities-and-design-details)
 - [Ethics video](https://youtu.be/OnbBFruUdxw)
