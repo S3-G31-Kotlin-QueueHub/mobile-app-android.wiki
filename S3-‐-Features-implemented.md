@@ -1,4 +1,3 @@
-# Features implemented
 
 Taking in account the [deliverable features in Sprint 2](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/Implemented-Features) in this sprint this implemented features were changed, because we migrate the backend services to Firebase. For that we change the data schema, data retrieving and the data sources. For more explanation in the next diagram you can see the general tools used by our application: 
 
