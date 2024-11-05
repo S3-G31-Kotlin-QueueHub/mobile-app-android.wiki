@@ -1,19 +1,21 @@
 # Eventual Connectivity Scenarios
-## Scenario 1: 
 
-  - **ID:** 1
+## Scenario 1: No network in authentication process 
+
+  - *ID:* 1
   
-  - **Event description:** 
+  - *Event description:* The user is filling the signup or login screens with the personal data. When the user decided to sent the petition to authenticate, but the petition fail because the user has no network. 
 
-  - **System response:**
+  - *System response:* Cancel the petition and show to user an informative message explain that he needs network to authenticate. 
 
-  - **Possible Anti-patterns:** 
+  - *Possible Anti-patterns:* Non-Informative Message: Inconsistent Message or Generic Messsage; Stuck progress notification
 
-  - **Caching and retrieving strategy:** Network Only.
+  - *Caching and retrieving strategy:* Network Only. But if the app has information about last authentication in preferences, the application don´t need to authenticate the user. 
 
-  - **Storage type:** 
+  - *Storage type:* Local data manager to preferences, and cache to save information typing in the text fields.
 
-  - **Stored data type:** 
+  - *Stored data type:* The user email could be saved to avoid rewriting, in preferences we save the user id of last use. 
+
 
 
 ## Scenario 2: Offline waiting turn
@@ -32,22 +34,22 @@
 * **Stored data type:** Information related to the turn like single value turn number and single value current turn number of the queue.
 
 
+## Scenario 3: No network in recommended places
 
-## Scenario 3: 
-
-  - **ID:** 3
+  - *ID:* 3
   
-  - **Event description:** 
+  - *Event description:* The user wants to go to recommended screen, but he has not network connectivity. 
 
-  - **System response:**
+  - *System response:* System need to alert that user hasn't connection and retrieve information saved in local storage, if user hasn´t data in local storage the application must shown only the message of no network connectivity. 
 
-  - **Possible Anti-patterns:** 
+  - *Possible Anti-patterns:* Non-existent result notification, Lost Content, Non-informative message.
 
-  - **Caching and retrieving strategy:** Network Only.
 
-  - **Storage type:** 
+  - *Caching and retrieving strategy:* Cached on network response. 
 
-  - **Stored data type:** 
+  - *Storage type:* Local Storage data manager.
+
+  - *Stored data type:* We will save information about the last recommended places.
 
 
 ## Scenario 4: 
