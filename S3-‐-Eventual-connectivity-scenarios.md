@@ -52,7 +52,7 @@
   - *Stored data type:* We will save information about the last recommended places.
 
 
-## Scenario 4: 
+## Scenario 4: Lost connectivity while joining a queue.
 
   - *ID:* 4
   
@@ -90,7 +90,7 @@
 
 
 
-## Scenario 6: 
+## Scenario 6: Offline profile data
 
   - *ID:* 6
   
