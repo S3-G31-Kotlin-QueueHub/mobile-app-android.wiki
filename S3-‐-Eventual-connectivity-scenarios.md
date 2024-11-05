@@ -106,7 +106,7 @@
 
   - *Stored data type:* The app saves information about the user in preferences, and the information in local storage about the common places of an user.
 
-## Scenario 7: 
+## Scenario 7:  No network in common places
 
   - *ID:* 7
   
