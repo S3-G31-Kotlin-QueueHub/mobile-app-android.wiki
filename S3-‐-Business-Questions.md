@@ -1,6 +1,6 @@
 
 
-Previously, we implemented for Sprint2 the Bussiness Questions listed in [this link](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/S1-%E2%80%90-Business-Questions)
+Previously, we implemented for Sprint2 the Bussiness Questions listed in [this link](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/Implemented-BQ)
 
 For this sprint, the following Bussiness Questions will be implemented.
 
