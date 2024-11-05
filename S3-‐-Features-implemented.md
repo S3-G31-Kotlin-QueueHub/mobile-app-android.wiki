@@ -6,7 +6,9 @@ Taking in account the [deliverable features in Sprint 2](https://github.com/S3-G
 And then, the additional implemented features for this sprint are: 
 
 - Authentication with Firebase
+![WhatsApp Image 2024-11-04 at 23 35 24_a083e835](https://github.com/user-attachments/assets/2762ceb7-177a-472f-8a78-f58eeb674b0c)
 - Sign Up with Firebase
+![WhatsApp Image 2024-11-04 at 23 35 24_0a76e45d](https://github.com/user-attachments/assets/00523460-a827-4468-9eff-3c74a277d1bd)
 - Common places of main screen with Firebase.
 - Recommended places with Firebase, additional you are able to list all places in that screen. 
 - Profile screen.
