@@ -29,7 +29,7 @@
 
 * **Storage type:** Cache manager
 
-* **Stored data type:** Information related to the turn like turn number and current turn number of the queue.
+* **Stored data type:** Information related to the turn like single value turn number and single value current turn number of the queue.
 
 
 
@@ -70,17 +70,17 @@
 
   - **ID:** 5
   
-  - **Event description:** 
+  - **Event description:** It is the turn of the user, but it lost the connection
 
-  - **System response:**
+  - **System response:** Notify and inform the user through a message about the connectivity problem and caching the last information about the turn state
 
-  - **Possible Anti-patterns:** 
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #1 Blocked Application 
 
-  - **Caching and retrieving strategy:** Network Only.
+  - **Caching and retrieving strategy:** Network falling back to cache
 
-  - **Storage type:** 
+  - **Storage type:** Cache manager
 
-  - **Stored data type:** 
+  - **Stored data type:** Turn state. In our application the turn can have a fourth state: cancelled, waiting, active and ended. In this case the state single value about the active state turn.
 
 
 
