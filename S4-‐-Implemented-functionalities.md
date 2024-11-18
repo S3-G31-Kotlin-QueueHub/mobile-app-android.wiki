@@ -6,4 +6,6 @@ b.Specify whatare  your  BQs  for  this  sprint(You  should  differentiate  whic
 
 c.Specify what is your eventual connectivity strategy(ies).
 
-d.Specify what is your local storage strategy(ies).e.Specify what is your multi-threading strategy(ies).f.Specify what is your caching strategy(ies)
+d.Specify what is your local storage strategy(ies).
+
+e.Specify what is your multi-threading strategy(ies).f.Specify what is your caching strategy(ies)
