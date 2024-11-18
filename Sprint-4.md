@@ -1,10 +1,11 @@
 # Sprint 4 - Deliverable
 
-- [Value proposition basing on implemented features]()
+- [Value proposition basing on implemented features](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/S4-%E2%80%90-Value-proposition-based-on-implemented-features)
+- [Micro-optimization]()
 - [Ethics video]()
 
 
-3.[Max 40points]Design, implement and justify micro-optimization strategies within the app.For this you have tofirst evaluate the performance using the profiling tool before  the  micro-optimization  implementation,  then  implement  the  optimization, finally use the profiling tool again to test the modified features. (This is evaluated in the Wiki)“Since you have to show the implementation of micro optimization, you have to show your code and the results on the profiling tool before implementing the micro-optimization, then you have to show also snippets of code for the implementation and also the results of the profiling tool.“
+
 
 5.[Max 15points] Implement Xviewsin total(these views have to be different from the ones implemented in Sprint 2).a.If you are a group of X, you should implement Xviews in total; eachof you must implement one.“In total means that views in platform a + b = X
 
