@@ -1,11 +1,7 @@
-7.List all the functionalitiesand design detailsthat you implemented for this sprint, in the WIKI.If you do not do this, you are not enabled to present the oral examand you are going to score 0 in the deliverable and Oral Exam.This includes:
-
-a.List all the features that you will deliverin this sprint(including those that you already had in Sprint 2, You should differentiate which functionalities correspond to Sprint2 , which to sprint 3 and which to sprint 4).
-
-b.Specify whatare  your  BQs  for  this  sprint(You  should  differentiate  which BQs correspond to Sprint 2, which to sprint 3 and which to sprint 4).
-
-c.Specify what is your eventual connectivity strategy(ies).
-
-d.Specify what is your local storage strategy(ies).
-
-e.Specify what is your multi-threading strategy(ies).f.Specify what is your caching strategy(ies)
+* [Sprint 2](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/S4-%E2%80%90-Sprint-2)
+* [Sprint 3](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/S4-%E2%80%90-Sprint-3)
+* [Sprint 4](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/S4-%E2%80%90-Sprint-4)
+* [Connectivity strategies](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/S4-%E2%80%90-Connectivity-strategy(ies))
+* [Local storage strategy(ies)](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/S4-%E2%80%90-Local-storage-strategies)
+* [Multi-threading strategies](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/S4-%E2%80%90-Multi%E2%80%90threading-strategies)
+* [Caching strategies](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/S4-%E2%80%90-Caching-strategies)
