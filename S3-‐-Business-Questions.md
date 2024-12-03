@@ -9,9 +9,7 @@ For this sprint, the following Bussiness Questions will be implemented.
 
 **Justification:** This question aims to improve the user experience by identifying the locations with the longest wait times during specific periods. This information allows recommendations to be shown to the user on where it would be best to queue.
 
-BQ 2.5 Question: How many times the users did a queue in the last month?
-
-Justification: This question aims to improve the user experience by identifying the locations with the longest wait times during specific periods. This information allows recommendations to be shown to the user on where it would be best to queue.
+BQ 2.5 Question: How many queues the users did in the last month?
 
 
 
