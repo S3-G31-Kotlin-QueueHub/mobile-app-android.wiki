@@ -1,1 +1,2 @@
-xd
+* Functionalities and design details
+* BQs
