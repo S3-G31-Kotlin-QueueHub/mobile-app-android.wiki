@@ -8,3 +8,7 @@ Structures such as ArrayList and LinkedHashMap were also observed, which can be 
 On the other hand, memory consumption shows sudden peaks, which can be attributed to screen changes that require data loading, in this case from the Firebase backend. These spikes are typical during data fetching operations and when preparing data for display.
 
 Overall, despite the temporary increase in memory usage, these instances were effectively managed, with a substantial portion allocated in the new space, indicating efficient garbage collection. However, there were isolated instances of memory leaks associated with certain classes that could potentially impact performance if not addressed.
+
+# Profile review
+
+<img width="1342" alt="image" src="https://github.com/user-attachments/assets/f19fc8ae-c44b-4f5d-a481-f0099710c4ef">
