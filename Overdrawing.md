@@ -1,5 +1,6 @@
 
 # Analysis of Overdrawing in Queuehub
+To start in [this video](https://youtube.com/shorts/fM-ZywXpx4A?feature=share) you can see the state of overdrawing before micro-optimization the application, in the sign in screen and in detailed screen you can see the areas where the UI has more overdrawing. Here we found an opportunity to do an optimization.
 
 In the video from [Queuehub](https://youtube.com/shorts/B9MQ7bup8iM), it can be seen how overdraw has been avoided on the login screen by removing colors from components that have the same color as the background. Overdraw signals (red color) only appear when the keyboard is opened. It is important to note that the search bar also shows overdraw, but this is unavoidable as it is a component that sits on top of others.
 
