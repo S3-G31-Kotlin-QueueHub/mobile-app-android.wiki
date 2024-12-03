@@ -5,3 +5,4 @@
 * [Local storage strategy(ies)](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/S4-%E2%80%90-Local-storage-strategies)
 * [Multi-threading strategies](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/S4-%E2%80%90-Multi%E2%80%90threading-strategies)
 * [Caching strategies](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/S4-%E2%80%90-Caching-strategies)
+* [Business Questions](https://github.com/S3-G31-Kotlin-QueueHub/mobile-app-android/wiki/S4-%E2%80%90-Business-Questions)
