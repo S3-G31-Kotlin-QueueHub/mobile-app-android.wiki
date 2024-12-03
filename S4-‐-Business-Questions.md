@@ -1,5 +1,12 @@
 These are the implemented Business Questions for this sprint: 
 
+# Type 3
+### BQ 3.1
+**Question:** What is the way to get into a queue most frequently used in the last year? QR, remote connection or in place turn machine?
+
+**Justification:** This question is design to evaluate the efficacy of other solutions to into in queue. Through this information allows us to what is the most used method and take decision to develop specific features. For example, if we found that the use of QR is so highest, we can implement a functionality that allows this feature.
+
+# Type 4
 ### BQ 4.5 
 **Question:** What were the principal commerce points visited in Bogotá?
 
