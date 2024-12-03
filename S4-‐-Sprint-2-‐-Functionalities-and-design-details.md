@@ -1,8 +1,5 @@
-# Implemented Features for QueueHub
+# Features Sprint 2
 
-During this sprint, we have implemented several key features aimed at enhancing the user experience and providing valuable insights. Here are the details of each feature:
-
----
 
 ### **Most Common Places Visited by the User**  
 By tracking the most frequent places a user visits, the app can offer a more personalized experience. On the home screen, users will see a list of places they’ve visited most often in the past month. This data is retrieved from backend services, which track the user’s visit history. This feature helps users easily access their favorite locations and makes the app feel more tailored to their preferences, improving overall satisfaction.
