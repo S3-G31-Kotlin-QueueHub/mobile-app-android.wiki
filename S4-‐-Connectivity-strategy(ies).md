@@ -1,4 +1,4 @@
-### Improved Connectivity Strategies for QueueHub
+### Connectivity Strategies
 
 QueueHub ensures a seamless user experience even in offline scenarios through robust connectivity strategies. Here's how we handle various situations to maintain functionality and keep users informed:
 
